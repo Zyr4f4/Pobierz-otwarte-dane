@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Przejazdy kolejowe</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera dane o przejazdach kolejowo-drogowych ze zbiorczej usługi WFS GUGiK dla obszaru wskazanego warstwą poligonową lub narysowanego na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Usługa integruje dane 13 operatorów sieci kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście, Cargotor, JSK, PMT, Infra SILESIA, KPK-LK, MB Infrastruktura, Euroterminal Sławków, PGNiG Termika). Narzędzie pozwala na pobranie wszystkich operatorów lub filtrowanie do wskazanych podmiotów, a także zapis do jednej wspólnej warstwy lub osobnych klas obiektów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie punktowych danych o przejazdach kolejowo-drogowych z oficjalnej usługi WFS GUGiK dla 13 zarządców sieci kolejowej w Polsce.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>kolej</keyword><keyword>przejazdy kolejowe</keyword><keyword>PKP PLK</keyword><keyword>PKP LHS</keyword><keyword>WKD</keyword><keyword>DSDiK</keyword><keyword>linie kolejowe</keyword><keyword>bezpieczeństwo</keyword><keyword>WFS</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzPrzejazdyKolejowe" displayname="Przejazdy kolejowe" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera dane o przejazdach kolejowo-drogowych ze zbiorczej usługi WFS GUGiK dla obszaru wskazanego warstwą poligonową lub narysowanego na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Usługa integruje dane 13 operatorów sieci kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście, Cargotor, JSK, PMT, Infra SILESIA, KPK-LK, MB Infrastruktura, Euroterminal Sławków, PGNiG Termika). Narzędzie pozwala na pobranie wszystkich operatorów lub filtrowanie do wskazanych podmiotów, a także zapis do jednej wspólnej warstwy lub osobnych klas obiektów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj ołówkiem poligon lub wskaż istniejącą warstwę.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtruj operatorów:&lt;/B&gt; Domyślnie pobierani są wszyscy zarządcy. Zaznacz 'Wybierz konkretnego operatora', aby wybrać interesujące Cię podmioty z listy.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Struktura warstw:&lt;/B&gt; Zaznacz 'Zapisz jako osobne warstwy dla każdego operatora' lub pozostaw odznaczone, aby otrzymać jedną wspólną warstwę z kolumną OPERATOR.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Atrybuty:&lt;/B&gt; Zapisywane są m.in.: OPERATOR, OGR_FID, GML_ID, NAZWA, KATEGORIA (A, B, C, D, E, F), STAC_SZLAK, IDDE, SEARCH.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę poligonową" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg obszaru pobierania przejazdów kolejowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filter_operator" displayname="Wybierz konkretnego operatora (domyślnie: wszyscy)" type="Optional" direction="Input" datatype="GPBoolean" expression="filter_operator">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zaznacz, aby aktywować listę wyboru i pobrać przejazdy tylko dla wybranych operatorów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wybrani_operatorzy" displayname="Operator sieci kolejowej" type="Optional" direction="Input" datatype="GPString" expression="wybrani_operatorzy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista zarządców infrastruktury kolejowej do pobrania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="split_layers" displayname="Zapisz jako osobne warstwy dla każdego operatora" type="Optional" direction="Input" datatype="GPBoolean" expression="split_layers">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Jeśli zaznaczone, każdy operator zostanie zapisany do osobnej klasy obiektów w geobazie. Jeśli odznaczone, powstanie jedna wspólna warstwa Przejazdy_kolejowe.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza docelowa (.gdb) na warstwy przejazdów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy nadpisać istniejące warstwy w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa punktowa dodawana do mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

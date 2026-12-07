@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>NMT / NMPT</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera siatki wysokościowe NMT (rzeźba powierzchni gruntu) oraz NMPT (uwzględniające obiekty wystające: budynki, lasy) ze skorowidzów WFS PZGiK GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje układy wysokościowe PL-EVRF2007-NH i PL-KRON86-NH, formaty źródłowe ASCII Grid (.asc) oraz TIFF (.tif). Opcjonalnie automatycznie konwertuje pobrane arkusze do jednolitego pliku GeoTIFF (EPSG:2180) i tworzy mozaikę wysokościową.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie danych Numerycznego Modelu Terenu (NMT) oraz Pokrycia Terenu (NMPT) z GUGiK z automatyczną konwersją do GeoTIFF i tworzeniem mozaiki.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>NMT</keyword><keyword>NMPT</keyword><keyword>DEM</keyword><keyword>DTM</keyword><keyword>DSM</keyword><keyword>wysokościówka</keyword><keyword>rzeźba terenu</keyword><keyword>GeoTIFF</keyword><keyword>ASCII Grid</keyword><keyword>EVRF2007</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzNMTNMPT" displayname="NMT / NMPT" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera siatki wysokościowe NMT (rzeźba powierzchni gruntu) oraz NMPT (uwzględniające obiekty wystające: budynki, lasy) ze skorowidzów WFS PZGiK GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje układy wysokościowe PL-EVRF2007-NH i PL-KRON86-NH, formaty źródłowe ASCII Grid (.asc) oraz TIFF (.tif). Opcjonalnie automatycznie konwertuje pobrane arkusze do jednolitego pliku GeoTIFF (EPSG:2180) i tworzy mozaikę wysokościową.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj poligon na mapie lub wskaż warstwę wektorową.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz typ modelu:&lt;/B&gt; NMT (Model Terenu) lub NMPT (Model Pokrycia Terenu).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz układ wysokościowy:&lt;/B&gt; PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtruj format i rozdzielczość:&lt;/B&gt; Opcjonalnie wskaż format (.asc/.tif) lub oczekiwany krok siatki (np. 1 m).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Mozaika wysokościowa:&lt;/B&gt; Zaznacz 'Zmozaikuj pobrane rastry do nowego pliku TIF...', aby scalić kafelki w jeden raster GeoTIFF z poprawnym układem odniesienia.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg przestrzenny pobierania arkuszy NMT/NMPT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="typ_danych" displayname="Typ danych" type="Required" direction="Input" datatype="GPString" expression="typ_danych">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Typ modelu wysokościowego: NMT (Model Terenu) lub NMPT (Model Pokrycia Terenu).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="uklad_wysokosciowy" displayname="Układ wysokościowy" type="Required" direction="Input" datatype="GPString" expression="uklad_wysokosciowy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Układ odniesienia wysokości: PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="tylko_aktualna" displayname="Pobierz najbardziej aktualne dane dla wybranego skorowidza" type="Required" direction="Input" datatype="GPBoolean" expression="tylko_aktualna">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobieranie wyłącznie najnowszych arkuszy wysokościowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wybrane_lata" displayname="Wybierz interesujące Cię lata (jeśli odznaczono opcję wyżej)" type="Optional" direction="Input" datatype="GPString" expression="wybrane_lata">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór konkretnych roczników opracowania modelu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="format_danych" displayname="Format danych (opcjonalny filtr)" type="Optional" direction="Input" datatype="GPString" expression="format_danych">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Filtr formatu plików: Wszystkie, Arc/Info ASCII Grid (.asc) lub TIFF (.tif).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="rozdzielczosc" displayname="Rozdzielczość przestrzenna (m) [opcjonalnie]" type="Optional" direction="Input" datatype="GPDouble" expression="rozdzielczosc">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny filtr rozdzielczości siatki GRID w metrach (np. 1.0 dla siatki 1x1 m).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_folder" displayname="Folder docelowy na pobrane pliki" type="Required" direction="Input" datatype="DEFolder" expression="out_folder">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder na dysku na pobrane pliki wysokościowe.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="create_mosaic" displayname="Zmozaikuj pobrane rastry do nowego pliku TIF i dodaj do mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="create_mosaic">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Scalenie wszystkich pobranych arkuszy w jeden spójny plik GeoTIFF z nadanym układem EPSG:2180.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_name" displayname="Nazwa pliku mozaiki (.tif)" type="Optional" direction="Input" datatype="GPString" expression="mosaic_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa wynikowego pliku scalonego rastra wysokościowego.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_per_year" displayname="Utwórz osobną mozaikę dla każdego roku" type="Optional" direction="Input" datatype="GPBoolean" expression="mosaic_per_year">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Utworzenie osobnego pliku GeoTIFF ze zmozaikowanym modelem wysokościowym dla każdego pobranego rocznika.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie, jeśli plik już istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nadpisanie istniejących plików.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="pelny_arkusz" displayname="Pobierz tylko w pełni wypełnione arkusze" type="Optional" direction="Input" datatype="GPBoolean" expression="pelny_arkusz">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pominięcie arkuszy brzegowych o niepełnym wypełnieniu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_datasets" displayname="Wynikowe pliki/zbiory danych (Ukryta)" type="Derived" direction="Output" datatype="DERasterDataset" expression="out_datasets">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowy raster wysokościowy dodawany do mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

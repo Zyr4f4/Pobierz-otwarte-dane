@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "release_date": "2026-12-07",
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "description": "Nowe wydanie pod nazwą Pobierz otwarte dane (39 narzędzi w 9 kategoriach): skorowidze fotogrametryczne, Plany Ogólne Gmin i WMS, BDOO, wizualizacja BDOT10k, strefa buforowa KGSG, stacje GIOŚ/UDT/IMGW oraz geologia (PIG-PIB MIDAS).",
+  "repository": "https://github.com/Zyr4f4/Pobierz-otwarte-dane",
+  "contact": "https://www.linkedin.com/in/mateusz-luba%C5%84ski/"
+}

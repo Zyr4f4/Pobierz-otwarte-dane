@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Dane z Rejestru Cen Nieruchomości (RCN)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera dane o transakcjach kupna/sprzedaży nieruchomości ze zbiorczej usługi WFS Rejestru Cen Nieruchomości (RCN) prowadzonej przez GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje warstwy: Działki (poligony), Lokale (punkty) oraz Budynki (poligony). Umożliwia zdefiniowanie obszaru poprzez słownik TERYT (powiat lub konkretna gmina) albo wskazanie odręcznego obszaru na mapie. Oferuje zaawansowane filtrowanie po dacie transakcji za pomocą kalendarza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie danych o transakcjach na rynku nieruchomości (działki, lokale, budynki) ze zbiorczej usługi WFS Rejestru Cen Nieruchomości GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>RCN</keyword><keyword>ceny nieruchomości</keyword><keyword>transakcje</keyword><keyword>wycena</keyword><keyword>działki</keyword><keyword>lokale</keyword><keyword>budynki</keyword><keyword>rynek pierwotny</keyword><keyword>rynek wtórny</keyword><keyword>WFS</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzRCN" displayname="Dane z Rejestru Cen Nieruchomości (RCN)" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera dane o transakcjach kupna/sprzedaży nieruchomości ze zbiorczej usługi WFS Rejestru Cen Nieruchomości (RCN) prowadzonej przez GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje warstwy: Działki (poligony), Lokale (punkty) oraz Budynki (poligony). Umożliwia zdefiniowanie obszaru poprzez słownik TERYT (powiat lub konkretna gmina) albo wskazanie odręcznego obszaru na mapie. Oferuje zaawansowane filtrowanie po dacie transakcji za pomocą kalendarza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz metodę określenia obszaru:&lt;/B&gt; 'Wybór powiatu z listy TERYT' LUB 'Wskaż obszar na mapie lub wybierz warstwę'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Dla wyboru TERYT:&lt;/B&gt; Wybierz województwo i powiat. Pole 'Gmina' jest opcjonalne – pozostawienie pustego pobiera transakcje dla całego powiatu.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz warstwy transakcji:&lt;/B&gt; Zaznacz Działki, Lokale i/lub Budynki.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtruj daty transakcji:&lt;/B&gt; Wskaż zakres dat (Data od / Data do) przy użyciu kalendarza.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Zapis wyników:&lt;/B&gt; Wskaż geobazę. Dane zapisywane są z kompletem pól atrybutowych (cena, cena za m², data, rodzaj rynku, udziały, numer transakcji).&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Sposób wskazania obszaru: lista TERYT (powiat/gmina) lub narysowany/wybrany obszar na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Województwo ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Powiat ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina (opcjonalna – pozostaw puste aby pobrać cały powiat)" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna gmina ze słownika TERYT. Pozostaw puste, aby pobrać transakcje dla całego wybranego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg przestrzenny transakcji narysowany ołówkiem lub wybrany z warstwy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="warstwy" displayname="Warstwy transakcji do pobrania" type="Required" direction="Input" datatype="GPString" expression="warstwy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybierz jedną lub więcej kategorii transakcji: Działki, Lokale, Budynki.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="date_from" displayname="Data transakcji od" type="Optional" direction="Input" datatype="GPDate" expression="date_from">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Początek zakresu dat transakcji (wybór z kalendarza, format YYYY-MM-DD).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="date_to" displayname="Data transakcji do" type="Optional" direction="Input" datatype="GPDate" expression="date_to">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Koniec zakresu dat transakcji (wybór z kalendarza, format YYYY-MM-DD).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na wynikowe klasy obiektów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Jeśli zaznaczone, istniejące warstwy RCN w geobazie zostaną nadpisane. Jeśli odznaczone, nowe transakcje zostaną dopisane bez powielania duplikatów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa transakcji dodawana do mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

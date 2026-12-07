@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261030</CreaDate>
+		<CreaTime>17000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261030</ModDate>
+		<ModTime>170000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Stacje jakości powietrza (GIOŚ)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty stacji pomiarowych jakości powietrza z oficjalnego API Głównego Inspektoratu Ochrony Środowiska (GIOŚ) – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie stacji dla całego kraju, ze słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem bieżących indeksów jakości (ogólny oraz dla PM10, PM2.5, NO2, SO2, O3) oraz rzeczywistych stężeń substancji zanieczyszczających w [µg/m³].&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie punktowych danych o stacjach jakości powietrza z rejestru GIOŚ (moduł IoT) wraz z bieżącym indeksem i stężeniami zanieczyszczeń w czasie rzeczywistym do geobazy projektu.</idPurp>
+		<idCredit>Główny Inspektorat Ochrony Środowiska (GIOŚ) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>jakość powietrza</keyword><keyword>GIOŚ</keyword><keyword>smog</keyword><keyword>PM10</keyword><keyword>PM2.5</keyword><keyword>NO2</keyword><keyword>SO2</keyword><keyword>O3</keyword><keyword>TERYT</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzJakoscPowietrza" displayname="Stacje jakości powietrza (GIOŚ)" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty stacji pomiarowych jakości powietrza z oficjalnego API Głównego Inspektoratu Ochrony Środowiska (GIOŚ) – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie zapisuje punkty do Geodatabase wraz z indeksem jakości powietrza, zanieczyszczeniem krytycznym oraz najnowszymi stężeniami substancji w czasie rzeczywistym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zasięg danych / Metoda określenia obszaru:&lt;/B&gt; Wybierz 'Kaskadowy wybór z listy TERYT (Województwo -&gt; Powiat)', 'Cały kraj' lub 'Wskaż obszar na mapie lub wybierz warstwę'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtrowanie TERYT:&lt;/B&gt; Wskaż województwo, a opcjonalnie konkretny powiat.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Bieżące stężenia substancji:&lt;/B&gt; Pozostaw zaznaczone, aby odpytać stacje o najświeższe odczyty stężeń PM10, PM2.5, NO2, SO2, O3 i CO [µg/m³].&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Tylko stacje z indeksem:&lt;/B&gt; Zaznacz, aby pominąć stacje, dla których w danym momencie nie ma wyliczonego indeksu.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Domyślnie podpowiadana jest domyślna geobaza bieżącego projektu (.gdb).&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybierz metodę wyboru obszaru: Cały kraj, słownik TERYT (Województwo -&gt; Powiat) lub ołówek / warstwa wektorowa na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny zasięg przestrzenny pobierania stacji wskazany na mapie (rysowany poligonem lub wybrana warstwa).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór powiatu w ramach wybranego województwa lub opcja pobrania dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="fetch_measurements" displayname="Pobierz bieżące stężenia substancji (PM10, PM2.5, NO2, SO2, O3, CO) [µg/m³]" type="Optional" direction="Input" datatype="GPBoolean" expression="fetch_measurements">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa, czy pobrać odczyty stężeń substancji w czasie rzeczywistym z poszczególnych czujników stacji pomiarowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="only_with_index" displayname="Pobierz tylko stacje posiadające aktualny indeks jakości" type="Optional" direction="Input" datatype="GPBoolean" expression="only_with_index">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Filtruje obiekty, pozostawiając wyłącznie stacje z wyliczonym bieżącym Polskim Indeksem Jakości Powietrza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na warstwę wynikową Stacje_jakosci_powietrza_GIOS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy nadpisać istniejącą warstwę Stacje_jakosci_powietrza_GIOS w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Pobrana warstwa stacji jakości powietrza" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa punktowa dodawana do aktywnej mapy projektu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

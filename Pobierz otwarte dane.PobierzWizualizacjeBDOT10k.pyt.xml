@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261206</CreaDate>
+		<CreaTime>12000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261206</ModDate>
+		<ModTime>120000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Wizualizacja kartograficzna BDOT10k</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera gotowe arkusze wizualizacji kartograficznej BDOT10k w formatach GeoTIFF (bezszwowe rastry z georeferencją) oraz PDF w skalach 1:10 000, 1:25 000, 1:50 000 i 1:100 000 bezpośrednio z otwartych zasobów GUGiK (opendata.geoportal.gov.pl). Zakres można wskazać warstwą/rysunkiem, kaskadowym wyborem TERYT albo wpisując godła map w układzie PL-1992.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie arkuszy map topograficznych — wizualizacji kartograficznej BDOT10k w skalach 1:10 000 – 1:100 000 (GeoTIFF / PDF).</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>BDOT10k</keyword><keyword>wizualizacja kartograficzna</keyword><keyword>godło</keyword><keyword>PL-1992</keyword><keyword>GeoTIFF</keyword><keyword>PDF</keyword><keyword>topografia</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzWizualizacjeBDOT10k" displayname="Wizualizacja kartograficzna BDOT10k" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera arkusze wizualizacji kartograficznej BDOT10k (GeoTIFF / PDF) w skalach 1:10 000, 1:25 000, 1:50 000 i 1:100 000.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Krok 1:&lt;/B&gt; Wybierz skalę opracowania (1:10 000, 1:25 000, 1:50 000 lub 1:100 000) oraz format pliku (GeoTIFF, PDF lub oba).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Krok 2:&lt;/B&gt; Określ zasięg: wskaż obszar na mapie / warstwę, wybierz jednostkę TERYT albo wpisz godło lub listę godeł PL-1992 (np. N-34-139-A-c-1 lub N-34-139).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Krok 3:&lt;/B&gt; Wskaż folder docelowy i uruchom narzędzie. Pobrane rastry GeoTIFF mogą zostać automatycznie dodane do aktywnej mapy w grupie warstw.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="skala" displayname="Skala opracowania" type="Required" direction="Input" datatype="GPString" expression="skala">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Skala arkuszy wizualizacji kartograficznej BDOT10k: 1:10 000, 1:25 000, 1:50 000 lub 1:100 000.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="format_pliku" displayname="Format pliku" type="Required" direction="Input" datatype="GPString" expression="format_pliku">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Format pobieranych arkuszy: GeoTIFF (.tif) z georeferencją, PDF (.pdf) lub oba formaty.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="area_method" displayname="Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Sposób wyznaczenia arkuszy: obszar na mapie / warstwa, kaskadowy wybór TERYT lub wpisanie godeł PL-1992.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Warstwa poligonowa lub obrys narysowany narzędziem ołówka — pobrane zostaną wszystkie arkusze przecinające ten obszar.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Województwo ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Powiat ze słownika TERYT. Puste pole oznacza całe wybrane województwo.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina (opcjonalnie - puste oznacza cały powiat)" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Gmina ze słownika TERYT. Puste pole oznacza cały wybrany powiat.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="godla_input" displayname="Godło lub lista godeł PL-1992 (np. N-34-139-A-c-1; N-34-139)" type="Optional" direction="Input" datatype="GPString" expression="godla_input">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pojedyncze godło lub lista godeł rozdzielonych średnikiem/przecinkiem/spacją. Podanie godła w mniejszej skali (np. N-34-139) automatycznie rozwija je na arkusze w wybranej skali.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_folder" displayname="Folder docelowy na pobrane pliki" type="Required" direction="Input" datatype="DEFolder" expression="out_folder">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Katalog na dysku, do którego trafią pobrane pliki GeoTIFF/PDF oraz raport metadanych CSV.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="add_to_map" displayname="Dodaj pobrane rastry GeoTIFF do aktywnej mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="add_to_map">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Dodaje pobrane pliki GeoTIFF do aktywnej mapy w ArcGIS Pro (do 50 arkuszy).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie, jeśli plik już istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wymusza ponowne pobranie i nadpisanie istniejących plików na dysku.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_path" displayname="Folder z pobranymi plikami (Ukryta)" type="Derived" direction="Output" datatype="DEFolder" expression="out_path">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Ścieżka do folderu z pobranymi arkuszami.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

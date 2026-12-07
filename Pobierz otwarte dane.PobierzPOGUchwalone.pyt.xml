@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261126</CreaDate>
+		<CreaTime>12000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261201</ModDate>
+		<ModTime>195500</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Plany ogólne gmin - uchwalone (obowiązujące)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera, parsuje i wizualizuje uchwalone (obowiązujące) Plany Ogólne Gmin (POG) z oficjalnych rejestrów (Rejestr Urbanistyczny, WDU, BIP) dla wskazanej gminy, całego powiatu lub województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie i konwersja uchwalonych planów ogólnych gmin (GML/ZIP) do geobazy wraz z automatyczną symbolizacją i podglądem HTML.</idPurp>
+		<searchKeys>
+			<keyword>GUGiK</keyword>
+			<keyword>POG</keyword>
+			<keyword>plan ogólny</keyword>
+			<keyword>uchwalony</keyword>
+			<keyword>planowanie przestrzenne</keyword>
+			<keyword>GML</keyword>
+		</searchKeys>
+	</dataIdInfo>
+	<tool name="PobierzPOGUchwalone" displayname="Plany ogólne gmin - uchwalone (obowiązujące)" toolboxalias="GUGiK_tools">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera obowiązujące plany ogólne gmin ze źródeł urzędowych oraz zapisuje warstwy wektorowe w geobazie i podgląd HTML Leaflet.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<parameters>
+			<param name="wojewodztwo" displayname="Województwo" type="Required" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (pozostaw puste dla całego województwa)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny wybór powiatu; brak wyboru uruchamia pobieranie dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina (pozostaw puste dla całego powiatu)" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny wybór pojedynczej gminy; brak wyboru uruchamia pobieranie dla całego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Docelowa geobaza dla warstw wektorowych (.gdb)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna geobaza plikowa (.gdb), do której zostaną zapisane warstwy POG.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_dir" displayname="Folder wyjściowy (zapis pobranego GML i raportu HTML)" type="Required" direction="Input" datatype="DEFolder" expression="out_dir">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder docelowy dla pobranych plików GML oraz wygenerowanego podglądu HTML.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="add_to_map" displayname="Dodaj utworzone warstwy do aktywnego okna mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="add_to_map">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Automatycznie dodaje wyeksportowane warstwy do aktywnej mapy w ArcGIS Pro wraz z symbolizacją.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="generuj_html" displayname="Utwórz interaktywną mapę podglądową HTML (Leaflet)" type="Optional" direction="Input" datatype="GPBoolean" expression="generuj_html">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Generuje samodzielny plik HTML z mapą podglądową Leaflet i tabelą atrybutów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisuj istniejące klasy obiektów w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zastępuje istniejące klasy obiektów oraz pobrane pliki, jeśli już istnieją.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

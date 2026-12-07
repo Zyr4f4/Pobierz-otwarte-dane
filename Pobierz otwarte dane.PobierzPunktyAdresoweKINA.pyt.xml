@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Punkty adresowe (KINA)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne urzędowe punkty adresowe (numery porządkowe budynków) z usługi WFS Krajowej Integracji Numeracji Adresowej (KINA).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pozwala na pobieranie danych dla obszaru wskazanego na mapie lub dla wybranej jednostki ze słownika TERYT (Województwo -&gt; Powiat -&gt; Gmina). Zapewnia automatyczne kafelkowanie zapytań i zapis pełnej struktury atrybutów adresowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie punktów numeracji adresowej z usługi WFS Krajowej Integracji Numeracji Adresowej (KINA) GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>KINA</keyword><keyword>adresy</keyword><keyword>punkty adresowe</keyword><keyword>numeracja</keyword><keyword>EMUiA</keyword><keyword>TERYT</keyword><keyword>WFS</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzPunktyAdresoweKINA" displayname="Punkty adresowe (KINA)" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne urzędowe punkty adresowe (numery porządkowe budynków) z usługi WFS Krajowej Integracji Numeracji Adresowej (KINA).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pozwala na pobieranie danych dla obszaru wskazanego na mapie lub dla wybranej jednostki ze słownika TERYT (Województwo -&gt; Powiat -&gt; Gmina). Zapewnia automatyczne kafelkowanie zapytań i zapis pełnej struktury atrybutów adresowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz metodę określenia obszaru:&lt;/B&gt; 'Wskaż obszar na mapie lub wybierz warstwę' LUB 'Kaskadowy wybór z listy TERYT (Woj -&gt; Pow -&gt; Gmi)'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Zdefiniuj zasięg:&lt;/B&gt; Użyj ołówka/warstwy lub wybierz jednostkę administracyjną ze słownika.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż geobazę docelową:&lt;/B&gt; Domyślnie podpowiadana jest geobaza projektu.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Atrybuty wynikowe:&lt;/B&gt; Zapisywane są m.in.: WOJEWODZTWO, POWIAT, NAZWA_GMINY, ID_GMINY, NAZWA_MIEJSCOWOSCI, ID_MIEJSCOWOSCI, NAZWA_ULICY, ID_ULICY, NUMER_PORZADKOWY, KOD_POCZTOWY, ID_IIP.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybierz sposób zdefiniowania zasięgu pobierania punktów adresowych:&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar na mapie lub wybierz warstwę:&lt;/B&gt; Zasięg rysowany odręcznie lub z warstwy.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Kaskadowy wybór z listy TERYT:&lt;/B&gt; Pobranie kompletu punktów dla wybranej gminy lub powiatu.&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Obszar przestrzenny pobierania danych (aktywny przy wyborze metody mapowej).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór powiatu ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór gminy ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na wynikową warstwę punktową.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_name" displayname="Nazwa warstwy docelowej" type="Required" direction="Input" datatype="GPString" expression="out_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa tworzonej klasy obiektów w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa punktów adresowych dodawana do mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

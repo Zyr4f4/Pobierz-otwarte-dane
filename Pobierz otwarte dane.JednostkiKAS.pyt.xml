@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261025</CreaDate>
+		<CreaTime>13150000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261025</ModDate>
+		<ModTime>131500</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Jednostki Krajowej Administracji Skarbowej</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne granice właściwości terytorialnej jednostek Krajowej Administracji Skarbowej (KAS) z usługi WFS Państwowego Rejestru Granic (PRG):&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Izby administracji skarbowej&lt;/LI&gt;&lt;LI&gt;Urzędy celno-skarbowe&lt;/LI&gt;&lt;LI&gt;Wyspecjalizowane urzędy skarbowe&lt;/LI&gt;&lt;LI&gt;Urzędy skarbowe&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie danych dla całego kraju lub przestrzenne odfiltrowanie jednostek ze słownika TERYT (Województwo -&gt; Powiat) lub poprzez wskazanie obszaru na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie granic właściwości terytorialnej jednostek Krajowej Administracji Skarbowej z usługi WFS Państwowego Rejestru Granic (PRG) GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>PRG</keyword><keyword>KAS</keyword><keyword>urząd skarbowy</keyword><keyword>izba administracji skarbowej</keyword><keyword>urząd celno-skarbowy</keyword><keyword>granice</keyword><keyword>TERYT</keyword><keyword>WFS</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="JednostkiKAS" displayname="Jednostki Krajowej Administracji Skarbowej" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera granice właściwości terytorialnej izb administracji skarbowej, urzędów celno-skarbowych oraz urzędów skarbowych z usługi WFS Państwowego Rejestru Granic (PRG).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz metodę określenia obszaru:&lt;/B&gt; 'Cały kraj' LUB 'Kaskadowy wybór z listy TERYT' LUB 'Wskaż obszar na mapie'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz warstwy do pobrania:&lt;/B&gt; Izby administracji skarbowej, Urzędy celno-skarbowe, Wyspecjalizowane urzędy skarbowe, Urzędy skarbowe.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż geobazę docelową.&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method"/>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features"/>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo"/>
+			<param name="powiat" displayname="Powiat" type="Optional" direction="Input" datatype="GPString" expression="powiat"/>
+			<param name="wybrane_warstwy" displayname="Warstwy do pobrania" type="Required" direction="Input" datatype="GPString" expression="wybrane_warstwy"/>
+			<param name="clip_geoms" displayname="Docinaj geometrie obiektów do granic wybranego obszaru" type="Optional" direction="Input" datatype="GPBoolean" expression="clip_geoms"/>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws"/>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite"/>
+			<param name="out_layers" displayname="Pobrane warstwy" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layers"/>
+		</parameters>
+	</tool>
+</metadata>

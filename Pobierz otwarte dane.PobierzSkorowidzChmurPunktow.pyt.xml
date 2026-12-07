@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261202</CreaDate>
+		<CreaTime>18000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261202</ModDate>
+		<ModTime>180000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Skorowidz chmur punktów LIDAR</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera wektorowe poligony arkuszy ze skorowidzów chmur punktów LIDAR WFS GUGiK (PL-EVRF2007-NH lub PL-KRON86-NH) do geobazy.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia szybki podgląd zasięgów arkuszy LAS/LAZ w trybie najbardziej aktualnego pokrycia, wybranych lat lub wszystkich dostępnych roczników. Na mapie tworzy grupę osobnych podwarstw według rocznika z kolorowymi obrysami oraz etykietą zawierającą rok, format i godło arkusza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie zasięgów kafelków chmur punktów LIDAR ze skorowidza WFS GUGiK do geobazy.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>LIDAR</keyword><keyword>ALS</keyword><keyword>skorowidz</keyword><keyword>LAS</keyword><keyword>LAZ</keyword><keyword>EVRF2007</keyword><keyword>KRON86</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzSkorowidzChmurPunktow" displayname="Skorowidz chmur punktów LIDAR" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera wektorowe poligony arkuszy ze skorowidzów chmur punktów LIDAR WFS GUGiK do geobazy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj obszar na mapie lub wybierz warstwę wejściową.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz układ wysokościowy:&lt;/B&gt; PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz tryb roczników:&lt;/B&gt; Najbardziej aktualne pokrycie, wybrane lata lub wszystkie dostępne lata.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Prezentacja na mapie:&lt;/B&gt; Grupa osobnych podwarstw dla każdego roku z kolorowymi obrysami i etykietą (rok, format, godło arkusza).&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg przestrzenny wyszukiwania arkuszy chmur punktów ALS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="uklad_wysokosciowy" displayname="Układ wysokościowy" type="Required" direction="Input" datatype="GPString" expression="uklad_wysokosciowy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Układ wysokościowy skorowidza: PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="tryb_rocznikow" displayname="Tryb wyboru roczników" type="Required" direction="Input" datatype="GPString" expression="tryb_rocznikow">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Tryb selekcji roczników nalotów skanowania laserowego.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wybrane_lata" displayname="Wybierz interesujące Cię lata" type="Optional" direction="Input" datatype="GPString" expression="wybrane_lata">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista roczników dostępna w trybie 'Wybrane lata'.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="pelny_arkusz" displayname="Tylko w pełni wypełnione arkusze" type="Optional" direction="Input" datatype="GPBoolean" expression="pelny_arkusz">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pomija arkusze brzegowe o niepełnym pokryciu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza (.gdb), w której zostanie zapisana warstwa poligonowa skorowidza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_name" displayname="Nazwa warstwy skorowidza" type="Required" direction="Input" datatype="GPString" expression="out_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa klasy obiektów tworzonej w geobazie oraz grupy warstw na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejącą warstwę" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czyści warstwę przed zapisem lub dopisuje nowe arkusze po odznaczeniu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowy skorowidz (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa klasa obiektów skorowidza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

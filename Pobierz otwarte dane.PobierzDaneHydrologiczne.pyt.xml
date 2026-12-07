@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261030</CreaDate>
+		<CreaTime>17000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261030</ModDate>
+		<ModTime>174000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Stacje hydrologiczne IMGW</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty stacji hydrologicznych (posterunków wodowskazowych) z oficjalnego API Instytutu Meteorologii i Gospodarki Wodnej (IMGW-PIB) – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie stacji dla całego kraju, ze słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem bieżących pomiarów stanów wód [cm], temperatur wody [°C], przepływów [m³/s], poziomów stanów ostrzegawczych i alarmowych oraz zjawisk lodowych i zarastania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie punktowych danych o stacjach hydrologicznych IMGW-PIB (moduł IoT) wraz z bieżącymi stanami wód i statusem zagrożenia powodziowego do geobazy projektu.</idPurp>
+		<idCredit>Instytut Meteorologii i Gospodarki Wodnej - PIB (IMGW-PIB) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>hydrologia</keyword><keyword>IMGW</keyword><keyword>stan wody</keyword><keyword>rzeka</keyword><keyword>wodowskaz</keyword><keyword>zagrożenie powodziowe</keyword><keyword>stan alarmowy</keyword><keyword>stan ostrzegawczy</keyword><keyword>przepływ</keyword><keyword>TERYT</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzDaneHydrologiczne" displayname="Stacje hydrologiczne IMGW" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty posterunków wodowskazowych z oficjalnego serwisu otwartych danych IMGW-PIB – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie zapisuje punkty do Geodatabase wraz z bieżącym stanem wody, temperaturą, przepływem, stanami ostrzegawczymi/alarmowymi oraz obliczonym statusem zagrożenia.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zasięg danych / Metoda określenia obszaru:&lt;/B&gt; Wybierz 'Kaskadowy wybór z listy TERYT (Województwo -&gt; Powiat)', 'Cały kraj' lub 'Wskaż obszar na mapie lub wybierz warstwę'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtrowanie TERYT:&lt;/B&gt; Wskaż województwo, a opcjonalnie konkretny powiat.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Kryterium filtracji:&lt;/B&gt; Pobierz wszystkie stacje lub tylko stacje z aktywnym pomiarem stanu wody.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Domyślnie podpowiadana jest domyślna geobaza bieżącego projektu (.gdb).&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybierz metodę wyboru obszaru: Cały kraj, słownik TERYT (Województwo -&gt; Powiat) lub ołówek / warstwa wektorowa na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny zasięg przestrzenny pobierania stacji wskazany na mapie (rysowany poligonem lub wybrana warstwa).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór powiatu w ramach wybranego województwa lub opcja pobrania dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filter_criteria" displayname="Kryterium filtracji stacji hydrologicznych" type="Required" direction="Input" datatype="GPString" expression="filter_criteria">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa kryterium pobierania obiektów: wszystkie stacje lub tylko stacje z aktywnym pomiarem stanu wody.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na warstwę wynikową Stacje_hydrologiczne_IMGW.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy nadpisać istniejące warstwy w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Pobrana warstwa stacji hydrologicznych" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa punktowa dodawana do aktywnej mapy projektu jako 'Stacje hydrologiczne (IMGW)'.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

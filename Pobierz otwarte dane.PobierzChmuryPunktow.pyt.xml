@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Chmury punktów LIDAR</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia pobieranie chmur punktów LIDAR ze skorowidzów WFS GUGiK w formatach LAS oraz skompresowanym LAZ.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pozwala na precyzyjny wybór układu wysokościowego (aktualny PL-EVRF2007-NH lub archiwalny PL-KRON86-NH) oraz rocznika nalotu. Przed pobraniem szacuje łączny rozmiar plików i ostrzega przed dużymi paczkami. Opcjonalnie tworzy zbiór LAS Dataset (.lasd) z nadanym układem wysokościowym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie danych lotniczego skanowania laserowego (ALS) w formatach LAS/LAZ ze skorowidzów GUGiK z automatycznym tworzeniem pliku LAS Dataset (.lasd).</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>LIDAR</keyword><keyword>ALS</keyword><keyword>chmura punktów</keyword><keyword>LAS</keyword><keyword>LAZ</keyword><keyword>LAS Dataset</keyword><keyword>lasd</keyword><keyword>skanowanie laserowe</keyword><keyword>wysokościówka</keyword><keyword>EVRF2007</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzChmuryPunktow" displayname="Chmury punktów LIDAR" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia pobieranie chmur punktów LIDAR ze skorowidzów WFS GUGiK w formatach LAS oraz skompresowanym LAZ.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pozwala na precyzyjny wybór układu wysokościowego (aktualny PL-EVRF2007-NH lub archiwalny PL-KRON86-NH) oraz rocznika nalotu. Przed pobraniem szacuje łączny rozmiar plików i ostrzega przed dużymi paczkami. Opcjonalnie tworzy zbiór LAS Dataset (.lasd) z nadanym układem wysokościowym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj poligon ołówkiem lub wybierz istniejącą warstwę.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz układ wysokościowy:&lt;/B&gt; PL-EVRF2007-NH (zalecany, obowiązujący w Polsce) lub archiwalny PL-KRON86-NH.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż roczniki:&lt;/B&gt; Pobierz najnowsze dane lub wskaż konkretne lata nalotów lotniczych.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Folder zapisu:&lt;/B&gt; Wskaż katalog na pobrane pliki chmur punktów.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Struktura LAS Dataset:&lt;/B&gt; Włącz opcję 'Utwórz strukturę LAS Dataset...', aby otrzymać gotowy do analiz zbiór .lasd w ArcGIS Pro.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg obszaru do pobrania chmur punktów ALS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="uklad_wysokosciowy" displayname="Układ wysokościowy" type="Required" direction="Input" datatype="GPString" expression="uklad_wysokosciowy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Układ wysokościowy: PL-EVRF2007-NH (obowiązujący) lub PL-KRON86-NH (archiwalny).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="tylko_aktualna" displayname="Pobierz najbardziej aktualne dane dla wybranego skorowidza" type="Required" direction="Input" datatype="GPBoolean" expression="tylko_aktualna">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobieranie wyłącznie najnowszych dostępnych chmur punktów dla wskazanego obszaru.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wybrane_lata" displayname="Wybierz interesujące Cię lata (jeśli odznaczono opcję wyżej)" type="Optional" direction="Input" datatype="GPString" expression="wybrane_lata">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista roczników nalotów do pobrania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_folder" displayname="Folder docelowy na pobrane pliki chmur punktów" type="Required" direction="Input" datatype="DEFolder" expression="out_folder">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder na dysku, w którym zostaną zapisane pliki .las/.laz.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="create_las_dataset" displayname="Utwórz strukturę LAS Dataset z pobranych plików i dodaj do mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="create_las_dataset">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Automatyczne utworzenie pliku .lasd łączącego pobrane chmury punktów w jedną warstwę ArcGIS Pro.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="las_dataset_name" displayname="Nazwa tworzonego pliku LAS Dataset (.lasd)" type="Optional" direction="Input" datatype="GPString" expression="las_dataset_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa pliku .lasd tworzonego w folderze docelowym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_per_year" displayname="Utwórz osobną strukturę LAS Dataset dla każdego roku" type="Optional" direction="Input" datatype="GPBoolean" expression="mosaic_per_year">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Utworzenie osobnego pliku LAS Dataset (.lasd) dla każdego z pobranych roczników.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie, jeśli plik już istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nadpisanie istniejących na dysku plików chmur punktów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="pelny_arkusz" displayname="Pobierz tylko w pełni wypełnione arkusze" type="Optional" direction="Input" datatype="GPBoolean" expression="pelny_arkusz">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pomiń arkusze brzegowe o częściowym pokryciu chmurą punktów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_datasets" displayname="Wynikowe pliki/zbiory danych (Ukryta)" type="Derived" direction="Output" datatype="DELasDataset" expression="out_datasets">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowy zbiór LAS Dataset dodawany do projektu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

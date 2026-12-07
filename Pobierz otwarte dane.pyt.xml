@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261012</CreaDate>
+		<CreaTime>10332900</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261207</ModDate>
+		<ModTime>183000</ModTime>
+	</Esri>
+	<toolbox name="Pobierz otwarte dane" alias="GUGiK_tools">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<toolsets>
+		</toolsets>
+	</toolbox>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Pobierz otwarte dane</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Przybornik do bezpośredniego pobierania, konwersji i importu danych przestrzennych GUGiK, PZGiK oraz wybranych polskich instytucji publicznych (GIOŚ, UDT, IMGW-PIB, PIG-PIB / system MIDAS) w środowisku ArcGIS Pro. Zawiera 39 narzędzi w 9 kategoriach tematycznych, obejmujące m.in. adresy, granice PRG, EGiB, dane fotogrametryczne i skorowidze, plany ogólne gmin (POG), topografię (BDOT10k, BDOO, PRNG), paczki RCN oraz geologię (złoża kopalin, obszary i tereny górnicze z systemu MIDAS).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Zintegrowane pobieranie i integracja urzędowych danych przestrzennych GUGiK w projektach ArcGIS Pro bez konieczności ręcznego pobierania plików przez przeglądarkę.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword>
+			<keyword>PZGiK</keyword>
+			<keyword>PRG</keyword>
+			<keyword>Policja</keyword>
+			<keyword>Straż Graniczna</keyword>
+			<keyword>Straż Pożarna</keyword>
+			<keyword>Obrona Cywilna</keyword>
+			<keyword>prokuratury</keyword>
+			<keyword>sądy</keyword>
+			<keyword>KAS</keyword>
+			<keyword>urząd skarbowy</keyword>
+			<keyword>Lasy Państwowe</keyword>
+			<keyword>nadleśnictwo</keyword>
+			<keyword>Wody Polskie</keyword>
+			<keyword>RZGW</keyword>
+			<keyword>urząd morski</keyword>
+			<keyword>archiwa</keyword>
+			<keyword>obszary morskie</keyword>
+			<keyword>morze terytorialne</keyword>
+			<keyword>GUS</keyword>
+			<keyword>obwody spisowe</keyword>
+			<keyword>rejony statystyczne</keyword>
+			<keyword>EGiB</keyword>
+			<keyword>ULDK</keyword>
+			<keyword>BDOT10k</keyword>
+			<keyword>BDOO</keyword>
+			<keyword>topografia</keyword>
+			<keyword>PRNG</keyword>
+			<keyword>ortofotomapa</keyword>
+			<keyword>LIDAR</keyword>
+			<keyword>NMT</keyword>
+			<keyword>NMPT</keyword>
+			<keyword>KINA</keyword>
+			<keyword>UUG</keyword>
+			<keyword>geokodowanie</keyword>
+			<keyword>RCN</keyword>
+			<keyword>turbiny</keyword>
+			<keyword>kolej</keyword>
+			<keyword>przejazdy</keyword>
+			<keyword>geologia</keyword>
+			<keyword>MIDAS</keyword>
+			<keyword>PIG-PIB</keyword>
+			<keyword>złoża</keyword>
+			<keyword>obszary górnicze</keyword>
+			<keyword>tereny górnicze</keyword>
+		</searchKeys>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Toolbox</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+</metadata>

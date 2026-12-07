@@ -1,0 +1,7 @@
+# Ujednolicenie końców linii w repozytorium
+* text=auto
+*.py text eol=lf
+*.pyt text eol=lf
+*.pyt.xml text eol=lf
+*.md text eol=lf
+*.json text eol=lf

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Obrys działek/obrębów/gmin/powiatów/województw (ULDK)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia bezpośrednie pobieranie geometrii granic działek ewidencyjnych, obrębów, gmin, powiatów oraz województw za pośrednictwem oficjalnego API Usługi Lokalizacji Działek Katastralnych (ULDK) GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pobierane poligony zapisywane są bezpośrednio w geobazie plikowej (.gdb) w państwowym układzie współrzędnych PL-1992 (EPSG:2180) wraz z pełnymi identyfikatorami TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie geometrii wektorowych (poligonów) granic katastralnych i jednostek administracyjnych bezpośrednio z oficjalnej Usługi Lokalizacji Działek Katastralnych (ULDK) GUGiK do geobazy.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>PZGiK</keyword><keyword>ULDK</keyword><keyword>działka</keyword><keyword>działki</keyword><keyword>obręb</keyword><keyword>kataster</keyword><keyword>EGiB</keyword><keyword>granice administracyjne</keyword><keyword>TERYT</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzDzialkeULDK" displayname="Obrys działek/obrębów/gmin/powiatów/województw (ULDK)" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia bezpośrednie pobieranie geometrii granic działek ewidencyjnych, obrębów, gmin, powiatów oraz województw za pośrednictwem oficjalnego API Usługi Lokalizacji Działek Katastralnych (ULDK) GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Pobierane poligony zapisywane są bezpośrednio w geobazie plikowej (.gdb) w państwowym układzie współrzędnych PL-1992 (EPSG:2180) wraz z pełnymi identyfikatorami TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz metodę wyszukiwania:&lt;/B&gt; Dostępne są trzy tryby: kliknięcie ołówkiem na mapie, wpisanie identyfikatorów TERYT lub kaskadowy wybór z list rozwijanych.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz typ pobieranego obiektu:&lt;/B&gt; Działka, Obręb, Gmina, Powiat lub Województwo.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Dla kliknięcia na mapie:&lt;/B&gt; Wybierz narzędzie ołówka w parametrze 'Wskaż obiekt na mapie' i kliknij lewym przyciskiem myszy wewnątrz szukanego obiektu.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Dla identyfikatora TERYT:&lt;/B&gt; Wpisz pełny kod jednostki. Możesz wprowadzić wiele identyfikatorów oddzielonych przecinkami, np.: &lt;I&gt;141201_1.0001.1867/2, 141201_1.0001.1868&lt;/I&gt;.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Dla wyboru kaskadowego:&lt;/B&gt; Wybierz kolejno Województwo, Powiat, Gminę i Obręb z list (w razie braku słownika teryt, narzędzie automatycznie pobierze go z GitHub). W polu numeru działki wpisz numer ewidencyjny (np. &lt;I&gt;123/4&lt;/I&gt; lub z oznaczeniem arkusza &lt;I&gt;AR_6.1/7&lt;/I&gt;).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Zapis wyników:&lt;/B&gt; Wskaż geobazę i nazwę warstwy. Narzędzie obsługuje dopisywanie nowych obiektów do istniejącej warstwy z automatycznym pomijaniem duplikatów.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Wskazówka:&lt;/B&gt; W przypadku zapytań o działki w miastach na prawach powiatu, identyfikator gminy w TERYT kończy się cyfrą 1 (np. Warszawa, Kraków).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="search_method" displayname="Metoda wyszukiwania" type="Required" direction="Input" datatype="GPString" expression="search_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa sposób wskazania obiektów do pobrania:&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Kliknięcie na mapie:&lt;/B&gt; Wskazanie punktu ołówkiem w oknie mapy.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Identyfikator TERYT:&lt;/B&gt; Ręczne wpisanie jednego lub wielu identyfikatorów po przecinku.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Kaskadowy wybór z listy:&lt;/B&gt; Dynamiczne listy rozwijane filtrujące jednostki administracyjne.&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="typ_obiektu" displayname="Typ pobieranego obiektu" type="Required" direction="Input" datatype="GPString" expression="typ_obiektu">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Kategoria jednostki przestrzennej, której geometria ma zostać pobrana z ULDK: Działka, Obręb, Gmina, Powiat lub Województwo.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="click_points" displayname="Wskaż obiekt na mapie (ołówek)" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="click_points">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Warstwa szkicu punktowego. Kliknij ikonę ołówka, a następnie kliknij punkt w granicach interesującego Cię obiektu w oknie aktywnej mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="parcel_id" displayname="Identyfikator TERYT (np. 141201_1.0001.1867/2 lub 141201_1). Kolejne obiekty oddziel przecinkiem." type="Optional" direction="Input" datatype="GPString" expression="parcel_id">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Jeden lub więcej pełnych identyfikatorów TERYT rozdzielonych przecinkami. Przykłady:&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Działka: 141201_1.0001.1867/2&lt;/LI&gt;&lt;LI&gt;Obręb: 141201_1.0001&lt;/LI&gt;&lt;LI&gt;Gmina: 141201_1&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista rozwijana województw. Wybór filtruje listę powiatów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista rozwijana powiatów należących do wybranego województwa. Wybór filtruje listę gmin.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista rozwijana gmin należących do wybranego powiatu. Wybór filtruje listę obrębów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="obreb" displayname="Obręb" type="Optional" direction="Input" datatype="GPString" expression="obreb">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista rozwijana obrębów ewidencyjnych należących do wybranej gminy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="dzialka_nr" displayname="Arkusz + Numer działki np. AR_6.1/7 lub 123/4" type="Optional" direction="Input" datatype="GPString" expression="dzialka_nr">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Numer ewidencyjny działki w wybranym obrębie. Przykłady zapisu:&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Numer prosty: 123 lub 123/4&lt;/LI&gt;&lt;LI&gt;Numer z arkuszem mapy: AR_6.1/7 lub AR1_15/2&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb), w której zostanie utworzona lub zaktualizowana wynikowa klasa obiektów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_name" displayname="Nazwa warstwy (istniejącej lub nowej)" type="Required" direction="Input" datatype="GPString" expression="out_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa wynikowej klasy obiektów w geobazie. Jeśli warstwa o podanej nazwie już istnieje, nowe obiekty zostaną do niej dopisane (z pominięciem duplikatów).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa poligonowa dodawana do spisu treści aktywnej mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

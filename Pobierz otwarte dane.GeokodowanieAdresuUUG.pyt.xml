@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Geokodowanie adresów (UUG)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia automatyczną lokalizację przestrzenną tabelarycznych danych adresowych przy użyciu oficjalnego API Uniwersalnej Usługi Geokodowania (UUG) GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje adresy w miastach z wydzielonymi ulicami oraz w mniejszych miejscowościach bez ulic (gdzie adresem jest miejscowość i numer porządkowy). Zapisuje warstwę punktową w układzie PL-1992 (EPSG:2180) wraz ze współrzędnymi X/Y, kodami TERYT, SIMC, ULIC oraz wskaźnikiem jakości dopasowania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Masowe geokodowanie tabelarycznych danych adresowych (Excel, CSV, tabele, warstwy) do punktów przestrzennych za pomocą Uniwersalnej Usługi Geokodowania (UUG) GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>UUG</keyword><keyword>geokodowanie</keyword><keyword>adresy</keyword><keyword>geocoding</keyword><keyword>lokalizacja</keyword><keyword>tabela</keyword><keyword>Excel</keyword><keyword>CSV</keyword><keyword>SIMC</keyword><keyword>TERYT</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="GeokodowanieAdresuUUG" displayname="Geokodowanie adresów (UUG)" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia automatyczną lokalizację przestrzenną tabelarycznych danych adresowych przy użyciu oficjalnego API Uniwersalnej Usługi Geokodowania (UUG) GUGiK.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Obsługuje adresy w miastach z wydzielonymi ulicami oraz w mniejszych miejscowościach bez ulic (gdzie adresem jest miejscowość i numer porządkowy). Zapisuje warstwę punktową w układzie PL-1992 (EPSG:2180) wraz ze współrzędnymi X/Y, kodami TERYT, SIMC, ULIC oraz wskaźnikiem jakości dopasowania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż tabelę wejściową:&lt;/B&gt; Może to być tabela geobazy, arkusz Excel (.xlsx/.xls), plik CSV lub istniejąca warstwa ze skojarzoną tabelą atrybutów.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż kolumny adresowe:&lt;/B&gt; Wymagana jest kolumna z miejscowością. Kolumny z ulicą, numerem porządkowym oraz gminą/powiatem/kodem TERYT są opcjonalne (pomagają rozróżnić miejscowości o identycznych nazwach).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtr obszaru TERYT:&lt;/B&gt; Opcjonalny filtr Województwo -&gt; Powiat -&gt; Gmina pozwala dodatkowo zawęzić geokodowanie do wskazanej jednostki administracyjnej.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wymóg ścisłego numeru:&lt;/B&gt; Opcja 'Wymagaj dokładnego numeru porządkowego' (domyślnie włączona) powoduje, że gdy podany numer budynku nie istnieje w rejestrze EMUiA/PRG, rekord nie zostanie zlokalizowany w przybliżonym punkcie.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wyniki geokodowania:&lt;/B&gt; Wynikowa warstwa zawiera kolumny z dokładnością dopasowania (0.0 - 1.0) oraz współrzędnymi X_2180 i Y_2180.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_table" displayname="Warstwa lub tabela z adresami" type="Required" direction="Input" datatype="DETable" expression="input_table">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Tabela, widok tabeli, arkusz Excel, plik CSV lub warstwa obiektów zawierająca kolumny z danymi adresowymi.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="city_field" displayname="Kolumna z miejscowością" type="Required" direction="Input" datatype="Field" expression="city_field">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa pola w tabeli wejściowej zawierającego nazwę miejscowości (np. Miejscowosc, Miasto).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="street_field" displayname="Kolumna z ulicą (opcjonalnie)" type="Optional" direction="Input" datatype="Field" expression="street_field">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa pola w tabeli wejściowej zawierającego nazwę ulicy lub placu (pozostaw puste dla miejscowości bez ulic).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="number_field" displayname="Kolumna z numerem porządkowym (opcjonalnie)" type="Optional" direction="Input" datatype="Field" expression="number_field">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa pola w tabeli wejściowej zawierającego numer porządkowy budynku (np. 12, 14A, 3/5).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="admin_field" displayname="Kolumna z gminą, powiatem lub kodem TERYT (opcjonalnie)" type="Optional" direction="Input" datatype="Field" expression="admin_field">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna kolumna z nazwą gminy, powiatu lub kodem TERYT ujednoznaczniająca miejscowości o tej samej nazwie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="exact_number" displayname="Wymagaj dokładnego numeru porządkowego" type="Optional" direction="Input" datatype="GPBoolean" expression="exact_number">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Jeśli zaznaczone, geokodowane są wyłącznie adresy, dla których odnaleziono ścisły numer porządkowy w państwowym rejestrze. Jeśli odznaczone, usługa dopasuje punkt do osi ulicy lub środka miejscowości.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa" type="Required" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na wynikową warstwę punktów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_name" displayname="Nazwa warstwy wynikowej" type="Required" direction="Input" datatype="GPString" expression="out_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa wynikowej klasy obiektów punktowych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filter_wojewodztwo" displayname="Województwo (opcjonalnie)" type="Optional" direction="Input" datatype="GPString" expression="filter_wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny filtr województwa ze słownika TERYT zawężający dopasowania UUG.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filter_powiat" displayname="Powiat (opcjonalnie)" type="Optional" direction="Input" datatype="GPString" expression="filter_powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny filtr powiatu ze słownika TERYT zawężający dopasowania UUG.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filter_gmina" displayname="Gmina (opcjonalnie)" type="Optional" direction="Input" datatype="GPString" expression="filter_gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny filtr gminy ze słownika TERYT zawężający dopasowania UUG.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowa warstwa punktowa geokodowanych adresów dodawana do mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

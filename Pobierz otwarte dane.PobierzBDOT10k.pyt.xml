@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Paczka BDOT10k</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne, aktualne paczki danych BDOT10k (Baza Danych Obiektów Topograficznych w skali 1:10 000) udostępniane bezpłatnie przez GUGiK w formatach SHP oraz GML dla wybranego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Dla formatu SHP narzędzie potrafi automatycznie rozpakować archiwum ZIP, zaimportować wszystkie warstwy tematyczne (budynki, drogi, lasy, wody, sieci uzbrojenia) do geobazy plikowej (.gdb) i dodać je do aktywnego okna mapy w ArcGIS Pro.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie aktualnych urzędowych paczek wektorowych Bazy Danych Obiektów Topograficznych (BDOT10k) dla powiatów bezpośrednio z otwartych zasobów GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>BDOT10k</keyword><keyword>topografia</keyword><keyword>wektor</keyword><keyword>powiat</keyword><keyword>PZGiK</keyword><keyword>SHP</keyword><keyword>GML</keyword><keyword>geobaza</keyword><keyword>baza topograficzna</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzBDOT10k" displayname="Paczka BDOT10k" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne, aktualne paczki danych BDOT10k (Baza Danych Obiektów Topograficznych w skali 1:10 000) udostępniane bezpłatnie przez GUGiK w formatach SHP oraz GML dla wybranego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Dla formatu SHP narzędzie potrafi automatycznie rozpakować archiwum ZIP, zaimportować wszystkie warstwy tematyczne (budynki, drogi, lasy, wody, sieci uzbrojenia) do geobazy plikowej (.gdb) i dodać je do aktywnego okna mapy w ArcGIS Pro.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz format paczki:&lt;/B&gt; SHP (Shapefile) lub GML.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz jednostkę TERYT:&lt;/B&gt; Wskaż Województwo, a następnie Powiat z dynamicznie aktualizowanej listy (w razie braku słownika, zostanie on automatycznie pobrany z GitHub).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż folder zapisu:&lt;/B&gt; Katalog na dysku, do którego zostanie pobrane archiwum ZIP.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Automatyczny import (tylko SHP):&lt;/B&gt; Pozostaw zaznaczoną opcję 'Wypakuj ZIP, dodaj warstwy do geobazy...', aby natychmiast otrzymać gotowe klasy obiektów w geobazie i na mapie.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Wskaż geobazę (.gdb), do której zostaną zaimportowane warstwy BDOT10k.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="format_paczki" displayname="Format paczki" type="Required" direction="Input" datatype="GPString" expression="format_paczki">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Format danych paczki BDOT10k: SHP (zalecany do pracy w ArcGIS) lub GML.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Required" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa z bazy TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat" type="Required" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór powiatu z bazy TERYT należącego do wybranego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_dir" displayname="Folder docelowy na pobrane paczki ZIP" type="Required" direction="Input" datatype="DEFolder" expression="out_dir">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder na dysku, w którym zostanie zapisany pobrany plik ZIP.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="process_all" displayname="Wypakuj ZIP, dodaj warstwy do geobazy i okna aktywnej mapy (tylko SHP)" type="Optional" direction="Input" datatype="GPBoolean" expression="process_all">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Automatyczne rozpakowanie archiwum i zaimportowanie wszystkich klas obiektów do wskazanej geobazy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa dla importu (tylko SHP)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb), w której zostaną utworzone klasy obiektów BDOT10k.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie / nadpisz w geobazie, jeśli istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nadpisanie istniejącego pliku ZIP oraz istniejących klas obiektów w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_path" displayname="Ścieżka do pobranych danych (Ukryta)" type="Derived" direction="Output" datatype="DEFolder" expression="out_path">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Ścieżka do pobranego i rozpakowanego folderu z danymi.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261204</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261204</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Baza danych obiektów ogólnogeograficznych</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne paczki Bazy Danych Obiektów Ogólnogeograficznych (BDOO, poziom szczegółowości odpowiadający mapie 1:250 000) udostępniane bezpłatnie przez GUGiK w formacie GML/ZIP dla wybranego województwa lub całej Polski (rocznik 2015 oraz 2021–2026+ z automatycznym wykrywaniem najnowszej dostępnej wersji).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie potrafi automatycznie rozpakować archiwum ZIP (w tym zagnieżdżone paczki wojewódzkie z archiwum krajowego), przekonwertować klasy GML/XML bezpośrednio do klas obiektów w geobazie plikowej (.gdb) w układzie EPSG:2180 oraz dodać warstwy tematyczne do aktywnego okna mapy w ArcGIS Pro w uporządkowanej grupie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie i automatyczna konwersja do geobazy danych Bazy Danych Obiektów Ogólnogeograficznych (BDOO) dla województw lub całej Polski z zasobów otwartych GUGiK.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>BDOO</keyword><keyword>Baza Danych Obiektów Ogólnogeograficznych</keyword><keyword>topografia</keyword><keyword>1:250000</keyword><keyword>GML</keyword><keyword>ZIP</keyword><keyword>PZGiK</keyword><keyword>geobaza</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzBDOO" displayname="Baza danych obiektów ogólnogeograficznych" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera oficjalne paczki Bazy Danych Obiektów Ogólnogeograficznych (BDOO, skala 1:250 000) udostępniane bezpłatnie przez GUGiK w formacie GML/ZIP dla wybranego województwa lub całej Polski.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalnie automatycznie rozpakowuje archiwum ZIP, konwertuje wszystkie klasy przestrzenne GML/XML bezpośrednio do geobazy plikowej (.gdb) i dodaje je do aktywnej mapy w ArcGIS Pro.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz zakres danych:&lt;/B&gt; Pojedyncze województwo lub cała Polska (paczka krajowa Polska_BDOO.zip).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz województwo i wersję danych:&lt;/B&gt; Dla zakresu wojewódzkiego wskaż województwo ze słownika TERYT. Domyślna opcja 'Najnowsza (automatycznie)' odczytuje aktualny rocznik z usługi GUGiK (dostępne są również historyczne wersje 2015 oraz 2021–2026).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż folder zapisu:&lt;/B&gt; Katalog na dysku, do którego zostanie pobrane i rozpakowane archiwum ZIP.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Konwersja do geobazy i mapy:&lt;/B&gt; Pozostaw zaznaczoną opcję rozpakowania i konwersji GML, aby zapisać gotowe klasy obiektów (EPSG:2180) w geobazie (.gdb) i dodać je do mapy w grupie warstw.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="zakres" displayname="Zakres danych" type="Required" direction="Input" datatype="GPString" expression="zakres">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór zakresu pobierania: pojedyncze Województwo albo Cała Polska.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa z bazy TERYT (wymagany przy zakresie 'Województwo').&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="rok" displayname="Wersja / rok danych" type="Required" direction="Input" datatype="GPString" expression="rok">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wersja rocznikowa BDOO: automatyczne wykrycie najnowszej edycji lub wybór konkretnego rocznika (2015, 2021–2026+).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_dir" displayname="Folder docelowy na pobrane paczki ZIP" type="Required" direction="Input" datatype="DEFolder" expression="out_dir">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder na dysku, w którym zostanie zapisane pobrane archiwum ZIP oraz rozpakowane pliki GML.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="process_all" displayname="Wypakuj ZIP, konwertuj GML do geobazy i dodaj warstwy do aktywnej mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="process_all">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Automatyczne rozpakowanie archiwum, konwersja klas GML/XML do geobazy plikowej i dodanie warstw do aktywnej mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa dla importu" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb), w której zostaną utworzone klasy obiektów BDOO (domyślnie geobaza bieżącego projektu).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie / nadpisz w geobazie, jeśli istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nadpisanie istniejącego pliku ZIP, rozpakowanego folderu oraz klas obiektów w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_path" displayname="Ścieżka do pobranych danych (Ukryta)" type="Derived" direction="Output" datatype="DEFolder" expression="out_path">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Ścieżka do folderu z pobranymi danymi BDOO.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

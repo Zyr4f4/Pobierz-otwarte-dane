@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261030</CreaDate>
+		<CreaTime>15500000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261030</ModDate>
+		<ModTime>155000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Stacje ładowania EV i paliw alternatywnych</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty ogólnodostępnych stacji ładowania pojazdów elektrycznych (EV) oraz stacji tankowania paliw alternatywnych: wodoru (H2), sprężonego gazu ziemnego (CNG) i skroplonego gazu ziemnego (LNG) z oficjalnej Ewidencji Infrastruktury Paliw Alternatywnych (EIPA UDT) - tożsamej ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia pobranie danych dla całego kraju, według słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem szczegółowych atrybutów technicznych, handlowych (operator, dane kontaktowe, adres, typy złączy, moce [kW], cennik, godziny otwarcia, metody płatności) oraz bieżącym statusem dostępności punktów w czasie rzeczywistym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie punktowych danych o stacjach ładowania pojazdów elektrycznych i paliw alternatywnych z rejestru EIPA UDT (moduł IoT) wraz ze statusem dostępności w czasie rzeczywistym do geobazy projektu.</idPurp>
+		<idCredit>Urząd Dozoru Technicznego (UDT EIPA) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>stacje ładowania</keyword><keyword>elektromobilność</keyword><keyword>EV</keyword><keyword>UDT</keyword><keyword>EIPA</keyword><keyword>wodór</keyword><keyword>CNG</keyword><keyword>LNG</keyword><keyword>paliwa alternatywne</keyword><keyword>ładowarki</keyword><keyword>TERYT</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzStacjeLadowaniaITankowania" displayname="Stacje ładowania EV i paliw alternatywnych" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty ogólnodostępnych stacji ładowania pojazdów elektrycznych (EV) oraz stacji tankowania paliw alternatywnych: wodoru (H2), sprężonego gazu ziemnego (CNG) i skroplonego gazu ziemnego (LNG) z oficjalnej Ewidencji Infrastruktury Paliw Alternatywnych (EIPA UDT) - tożsamej ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie zapisuje punkty do Geodatabase wraz z kompletem danych technicznych, lokalizacyjnych, handlowych i statusem zajętości w czasie rzeczywistym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zasięg danych / Metoda określenia obszaru:&lt;/B&gt; Wybierz 'Cała Polska', 'Wybór ze słownika TERYT (Województwo / Powiat)' lub 'Wskaż obszar na mapie (ołówek) lub wybierz warstwę'.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtrowanie TERYT:&lt;/B&gt; W przypadku wyboru słownika TERYT wskaż województwo, a następnie konkretny powiat lub wybierz pobranie całego województwa.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz rodzaje paliw:&lt;/B&gt; Zaznacz pożądane rodzaje stacji (domyślnie: ładowarki EV, wodór, CNG, LNG).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Status w czasie rzeczywistym:&lt;/B&gt; Pozostaw zaznaczone, aby pobrać bieżący stan dostępności punktów (wolny / zajęty / awaria).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Pobierz dane szczegółowe:&lt;/B&gt; Pozostaw zaznaczone, aby odpytać bazę o pełne metadane: operatora, adres, złącza, moce w kW, cenniki i dane kontaktowe.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Domyślnie podpowiadana jest domyślna geobaza bieżącego projektu (.gdb).&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybierz metodę wyboru obszaru: Cały kraj, słownik TERYT (Województwo -&gt; Powiat) lub ołówek / warstwa wektorowa na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny zasięg przestrzenny pobierania stacji wskazany na mapie (rysowany poligonem lub wybrana warstwa).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór powiatu w ramach wybranego województwa lub opcja pobrania dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="fuel_types" displayname="Rodzaje stacji i paliw alternatywnych do pobrania" type="Required" direction="Input" datatype="GPString" expression="fuel_types">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór typów stacji: ładowanie pojazdów elektrycznych (EV), wodór (H2), gaz CNG, gaz LNG.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="split_layers" displayname="Zapisz do osobnych warstw dla każdego rodzaju paliwa" type="Optional" direction="Input" datatype="GPBoolean" expression="split_layers">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Gdy zaznaczone (domyślnie), narzędzie tworzy dedykowane klasy obiektów dla każdego rodzaju paliwa (Stacje_ladowania_EV, Stacje_tankowania_wodoru, Stacje_tankowania_CNG, Stacje_tankowania_LNG). Gdy odznaczone, wszystkie stacje zapisywane są do jednej wspólnej warstwy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="fetch_status" displayname="Pobierz bieżący status dostępności punktów (w czasie rzeczywistym)" type="Optional" direction="Input" datatype="GPBoolean" expression="fetch_status">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa, czy pobrać aktualny status zajętości punktów (wolny / zajęty / awaria).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="fetch_details" displayname="Pobierz pełne dane szczegółowe (operator, adres, złącza, cennik)" type="Optional" direction="Input" datatype="GPBoolean" expression="fetch_details">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa, czy pobrać pełne informacje o operatorze, adresie, złączach, mocach i cennikach.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb) na warstwy wynikowe.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy nadpisać istniejące warstwy w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layers" displayname="Pobrane warstwy stacji" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layers">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowe warstwy punktowe dodawane do aktywnej mapy projektu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

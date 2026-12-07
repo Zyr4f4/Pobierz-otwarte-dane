@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261126</CreaDate>
+		<CreaTime>12000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261201</ModDate>
+		<ModTime>195500</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Wczytaj plan ogólny z pliku (GML / ZIP)</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wczytuje, parsuje, konwertuje do geobazy i stylizuje lokalny plik Planu Ogólnego Gminy w formacie GML, XML lub ZIP (np. pobrany z BIP gminy lub Rejestru Urbanistycznego).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Lokalny import, konwersja i stylizacja plików GML/XML/ZIP Planów Ogólnych Gmin w ArcGIS Pro.</idPurp>
+		<searchKeys>
+			<keyword>GUGiK</keyword>
+			<keyword>POG</keyword>
+			<keyword>plan ogólny</keyword>
+			<keyword>GML</keyword>
+			<keyword>ZIP</keyword>
+			<keyword>BIP</keyword>
+		</searchKeys>
+	</dataIdInfo>
+	<tool name="WczytajPOGPlik" displayname="Wczytaj plan ogólny z pliku (GML / ZIP)" toolboxalias="GUGiK_tools">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Konwertuje lokalny plik GML/XML/ZIP planu ogólnego gminy do klas obiektów geobazy wraz z podglądem HTML Leaflet.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<parameters>
+			<param name="in_file" displayname="Plik planu ogólnego (.gml, .xml, .zip)" type="Required" direction="Input" datatype="DEFile" expression="in_file">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Ścieżka do lokalnego pliku GML, XML lub archiwum ZIP zawierającego plan ogólny gminy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Docelowa geobaza dla warstw wektorowych (.gdb)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna geobaza plikowa (.gdb), w której zostaną zapisane warstwy planu ogólnego.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_dir" displayname="Folder wyjściowy (raport HTML / rozpakowane pliki)" type="Required" direction="Input" datatype="DEFolder" expression="out_dir">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder roboczy na rozpakowane pliki z archiwum ZIP oraz raport HTML Leaflet.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="add_to_map" displayname="Dodaj utworzone warstwy do aktywnego okna mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="add_to_map">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Automatycznie dodaje utworzone warstwy do aktywnej mapy w ArcGIS Pro z przypisaną symbolizacją.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="generuj_html" displayname="Utwórz interaktywną mapę podglądową HTML (Leaflet)" type="Optional" direction="Input" datatype="GPBoolean" expression="generuj_html">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Generuje interaktywną mapę HTML (Leaflet) na podstawie sparsowanych warstw.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisuj istniejące klasy obiektów w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nadpisuje istniejące klasy obiektów w geobazie oraz pliki wyjściowe.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

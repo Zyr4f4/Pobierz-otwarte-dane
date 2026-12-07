@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261024</CreaDate>
+		<CreaTime>19300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261024</ModDate>
+		<ModTime>193000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Ortofotomapa</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie odpytuje skorowidze WFS GUGiK i pobiera rastry ortofotomapy lotniczej (TIFF/JPEG2000) dla wskazanego obszaru zainteresowania.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia precyzyjne filtrowanie według typu skorowidza (standardowa vs prawdziwa true-ortho), rocznika wykonania zdjęć, kompozycji barwnej (RGB, CIR w bliskiej podczerwieni, czarno-biała), wielkości piksela oraz stopnia wypełnienia arkusza. Opcjonalnie automatycznie buduje zbiór mozaiki (Mosaic Dataset) w geobazie i liczy statystyki rastra.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie arkuszy ortofotomapy lotniczej ze skorowidzów WFS PZGiK GUGiK wraz z opcją automatycznego budowania mozaiki rastrowej (Mosaic Dataset).</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>GUGiK</keyword><keyword>ortofotomapa</keyword><keyword>orto</keyword><keyword>true-ortho</keyword><keyword>raster</keyword><keyword>zdjęcia lotnicze</keyword><keyword>CIR</keyword><keyword>podczerwień</keyword><keyword>mozaika</keyword><keyword>Mosaic Dataset</keyword><keyword>WFS</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzOrtofotomape" displayname="Ortofotomapa" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie odpytuje skorowidze WFS GUGiK i pobiera rastry ortofotomapy lotniczej (TIFF/JPEG2000) dla wskazanego obszaru zainteresowania.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia precyzyjne filtrowanie według typu skorowidza (standardowa vs prawdziwa true-ortho), rocznika wykonania zdjęć, kompozycji barwnej (RGB, CIR w bliskiej podczerwieni, czarno-biała), wielkości piksela oraz stopnia wypełnienia arkusza. Opcjonalnie automatycznie buduje zbiór mozaiki (Mosaic Dataset) w geobazie i liczy statystyki rastra.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zdefiniuj obszar:&lt;/B&gt; Narysuj poligon ołówkiem lub wskaż istniejącą warstwę wektorową.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz skorowidz:&lt;/B&gt; Standardowa ortofotomapa lub Prawdziwa (true-ortho).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Aktualność i roczniki:&lt;/B&gt; Zaznacz 'Pobierz najbardziej aktualne dane...' lub odznacz tę opcję i wybierz z listy konkretne lata (np. 2023, 2024).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Filtry barwne i rozdzielczość:&lt;/B&gt; Wybierz kompozycję barwną (RGB, CIR, Czarno-biała) oraz maksymalny rozmiar piksela terenowego.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Folder zapisu:&lt;/B&gt; Wskaż folder na dysku, do którego zostaną pobrane pliki rastrowe.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Automatyczna mozaika:&lt;/B&gt; Zaznacz 'Utwórz mozaikę z pobranych rastrów (Mosaic Dataset)', aby utworzyć w geobazie spójną mozaikę rastrową ze zbudowanymi piramidami i statystykami.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg przestrzenny pobierania arkuszy ortofotomapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="rodzaj_skorowidza" displayname="Rodzaj skorowidza" type="Required" direction="Input" datatype="GPString" expression="rodzaj_skorowidza">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór usługi skorowidza: Standardowa ortofotomapa lub Prawdziwa (true-ortho).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="tylko_aktualna" displayname="Pobierz najbardziej aktualne dane dla wybranego skorowidza" type="Required" direction="Input" datatype="GPBoolean" expression="tylko_aktualna">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Jeśli zaznaczone, narzędzie pobiera tylko najnowsze dostępne arkusze pokrywające wskazany obszar.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wybrane_lata" displayname="Wybierz interesujące Cię lata (jeśli odznaczono opcję wyżej)" type="Optional" direction="Input" datatype="GPString" expression="wybrane_lata">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Lista lat do pobrania (aktywna po wyłączeniu opcji pobierania wyłącznie najnowszych danych).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="typ_barwny" displayname="Typ barwny sceny" type="Optional" direction="Input" datatype="GPString" expression="typ_barwny">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Filtr kompozycji barwnej: Dowolna, RGB (barwy naturalne), CIR (bliska podczerwień), Czarno-biała.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wielkosc_piksela" displayname="Wielkość piksela (m) [opcjonalnie]" type="Optional" direction="Input" datatype="GPDouble" expression="wielkosc_piksela">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny filtr dokładnego rozmiaru piksela terenowego w metrach (np. 0.25 dla piksela 25 cm).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_folder" displayname="Folder docelowy na pobrane pliki" type="Required" direction="Input" datatype="DEFolder" expression="out_folder">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Folder na dysku, w którym zostaną zapisane pobrane pliki rastrowe.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="add_to_map" displayname="Dodaj wynik do aktywnej mapy" type="Optional" direction="Input" datatype="GPBoolean" expression="add_to_map">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy dodać pobrane rastry lub utworzoną mozaikę do widoku aktywnej mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="create_mosaic" displayname="Utwórz mozaikę z pobranych rastrów (Mosaic Dataset)" type="Optional" direction="Input" datatype="GPBoolean" expression="create_mosaic">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zaznacz, aby automatycznie utworzyć zbiór mozaiki (Mosaic Dataset) w geobazie i dodać do niego pobrane arkusze.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_name" displayname="Nazwa bazowa dla tworzonej mozaiki" type="Optional" direction="Input" datatype="GPString" expression="mosaic_name">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa zbioru mozaiki tworzonego w geobazie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_per_year" displayname="Utwórz osobną mozaikę dla każdego roku" type="Optional" direction="Input" datatype="GPBoolean" expression="mosaic_per_year">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Utworzenie osobnego zbioru mozaiki (Mosaic Dataset) w geobazie dla każdego pobranego rocznika ortofotomapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="max_rasters_per_mosaic" displayname="Maksymalna liczba rastrów na jedną mozaikę (0 = bez podziału)" type="Optional" direction="Input" datatype="GPLong" expression="max_rasters_per_mosaic">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Maksymalna liczba kafelków w jednej mozaice (0 = brak limitu / jedna wspólna mozaika).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_gdb" displayname="Geobaza docelowa dla mozaiki" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_gdb">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Geobaza plikowa (.gdb), w której zostanie zapisany zbiór mozaiki.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="mosaic_timeout_min" displayname="Limit czasu tworzenia jednej mozaiki (minuty, 0 = bez limitu)" type="Optional" direction="Input" datatype="GPLong" expression="mosaic_timeout_min">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Maksymalny czas oczekiwania na utworzenie jednej mozaiki w osobnym procesie roboczym (w minutach, domyślnie 45 min).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Pobierz ponownie, jeśli plik już istnieje" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Czy nadpisać pliki rastrowe, jeśli istnieją już w folderze docelowym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="pelny_arkusz" displayname="Pobierz tylko w pełni wypełnione arkusze" type="Optional" direction="Input" datatype="GPBoolean" expression="pelny_arkusz">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pomiń arkusze brzegowe o częściowym wypełnieniu treścią fotograficzną.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_rasters" displayname="Wynikowe rastry/mozaiki (Ukryta)" type="Derived" direction="Output" datatype="DERasterDataset" expression="out_rasters">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wynikowe zbiory rastrowe lub mozaiki.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

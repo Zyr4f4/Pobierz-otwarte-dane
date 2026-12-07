@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261207</CreaDate>
+		<CreaTime>18300000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261207</ModDate>
+		<ModTime>183000</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Złoża kopalin</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera granice udokumentowanych złóż kopalin oraz wyselekcjonowanych złóż wybilansowanych (archiwalnych) w układzie EPSG:2180. Wszystkie narzędzia w kategorii „9. Geologia” korzystają bezpośrednio z zasobów systemu MIDAS (System Gospodarki i Ochrony Bogactw Mineralnych Polski / Centralna Baza Danych Geologicznych) udostępnianego przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB): https://baza.pgi.gov.pl/geoportal/uslugi/gis.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie danych dla wybranej jednostki TERYT (województwo, powiat lub gmina z granicą z ULDK), dla obszaru wskazanego na mapie (ołówek / warstwa poligonowa) albo dla całego kraju, z opcjonalnym filtrowaniem po nazwie lub symbolu kopaliny.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie poligonowych granic udokumentowanych oraz wybilansowanych złóż kopalin z systemu MIDAS (PIG-PIB) bezpośrednio do geobazy projektu ArcGIS Pro.</idPurp>
+		<idCredit>Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB), system MIDAS (Centralna Baza Danych Geologicznych) | Usługi GIS: https://baza.pgi.gov.pl/geoportal/uslugi/gis | Autor wtyczki: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>geologia</keyword><keyword>MIDAS</keyword><keyword>PIG-PIB</keyword><keyword>CBDG</keyword><keyword>złoża</keyword><keyword>kopaliny</keyword><keyword>złoża wybilansowane</keyword><keyword>surowce mineralne</keyword><keyword>TERYT</keyword><keyword>GUGiK</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzZlozaKopalin" displayname="Złoża kopalin" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera granice udokumentowanych złóż kopalin oraz wyselekcjonowanych złóż wybilansowanych (archiwalnych) z systemu MIDAS Państwowego Instytutu Geologicznego – PIB (PIG-PIB, https://baza.pgi.gov.pl/geoportal/uslugi/gis) do geobazy w układzie EPSG:2180.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Źródło danych (system MIDAS PIG-PIB):&lt;/B&gt; Wszystkie narzędzia w folderze „9. Geologia” pobierają dane z usług GIS Państwowego Instytutu Geologicznego – PIB (system MIDAS / CBDG: https://baza.pgi.gov.pl/geoportal/uslugi/gis).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zasięg danych:&lt;/B&gt; Wybierz jednostkę administracyjną ze słownika TERYT (Województwo -&amp;gt; Powiat -&amp;gt; Gmina), wskaż obszar na mapie (ołówek / warstwa poligonowa) lub pobierz dane dla całego kraju.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Warstwy do pobrania:&lt;/B&gt; Domyślnie pobierana jest warstwa &lt;I&gt;Udokumentowane złoża kopalin&lt;/I&gt;; dodatkowo możesz zaznaczyć warstwę &lt;I&gt;Złoża wybilansowane (archiwalne)&lt;/I&gt;.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Rodzaje kopalin:&lt;/B&gt; Opcjonalnie zaznacz na liście z polami wyboru interesujące Cię rodzaje kopalin (brak zaznaczenia pobiera wszystkie kopaliny).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Wskaż geobazę plikową (.gdb) lub pozostaw domyślną geobazę projektu. Wynikowe klasy obiektów (&lt;I&gt;Zloza_kopalin&lt;/I&gt;, &lt;I&gt;Zloza_wybilansowane&lt;/I&gt;) zostaną automatycznie dodane do aktywnej mapy.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Sposób wyznaczenia obszaru pobierania złóż kopalin: kaskadowy wybór ze słownika TERYT, cały kraj lub poligon wskazany na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Obszar wyszukiwania narysowany na mapie lub wskazany jako warstwa poligonowa (aktywny dla metody wskazania obszaru).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Województwo ze słownika TERYT, dla którego granic pobrane zostaną złoża kopalin z systemu MIDAS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny powiat w wybranym województwie. Pozostaw puste, aby pobrać dane dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina (opcjonalnie - puste oznacza cały powiat)" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna gmina w wybranym powiecie. Pozostaw puste, aby pobrać dane dla całego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="warstwy" displayname="Warstwy do pobrania" type="Required" direction="Input" datatype="GPString" expression="warstwy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór warstw z systemu MIDAS PIG-PIB: Udokumentowane złoża kopalin (domyślnie) oraz opcjonalnie Złoża wybilansowane (archiwalne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="filtr_kopalina" displayname="Rodzaje kopalin (opcjonalnie - brak zaznaczenia oznacza wszystkie)" type="Optional" direction="Input" datatype="GPString" expression="filtr_kopalina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna lista wyboru (checkboxy) z rodzajami kopalin występującymi w systemie MIDAS (62 rodzaje). Brak zaznaczenia oznacza brak filtrowania i pobranie wszystkich kopalin.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Docelowa geobaza plikowa (.gdb), w której zapisane zostaną klasy obiektów Zloza_kopalin oraz Zloza_wybilansowane.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa, czy wyczyścić i nadpisać istniejące klasy obiektów w geobazie docelowej przed zapisem nowych rekordów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Parametr wyjściowy wskazujący ostatnią zapisaną klasę obiektów (automatycznie dodawaną do aktywnej mapy).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

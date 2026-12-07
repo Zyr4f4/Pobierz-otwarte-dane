@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261126</CreaDate>
+		<CreaTime>12000000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261201</ModDate>
+		<ModTime>195500</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Usługi WMS planowania przestrzennego</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Dodaje oficjalne usługi przeglądania WMS planowania przestrzennego (uchwalone i projektowane plany ogólne gmin POG, MPZP, SUiKZP) bezpośrednio do aktywnej mapy projektu ArcGIS Pro.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Szybkie dodawanie krajowych usług przeglądania WMS (POG, MPZP, SUiKZP) do aktywnej mapy ArcGIS Pro.</idPurp>
+		<searchKeys>
+			<keyword>GUGiK</keyword>
+			<keyword>WMS</keyword>
+			<keyword>POG</keyword>
+			<keyword>MPZP</keyword>
+			<keyword>SUiKZP</keyword>
+			<keyword>planowanie przestrzenne</keyword>
+		</searchKeys>
+	</dataIdInfo>
+	<tool name="DodajPOGWMS" displayname="Usługi WMS planowania przestrzennego" toolboxalias="GUGiK_tools">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Dodaje wybraną ogólnokrajową usługę WMS planowania przestrzennego do aktywnego widoku mapy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<parameters>
+			<param name="usluga_wms" displayname="Oficjalna usługa WMS do dodania" type="Required" direction="Input" datatype="GPString" expression="usluga_wms">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Nazwa oficjalnej usługi WMS planowania przestrzennego (POG uchwalone/projektowane, KIMPZP, KISU) do podłączenia w aktywnej mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>
