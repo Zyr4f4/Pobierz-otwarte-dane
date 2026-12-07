@@ -1,4 +1,4 @@
-## <b>Toolbox odpowiedzialny za pobieranie danych udostępnianych przez GUGiK w ArcGIS Pro</b>
+## <b>Toolbox odpowiedzialny za otwartych danych w ArcGIS Pro</b>
 
 ### <b>Aktualizacja `v1.0.0` (2026-12-07) — nowa nazwa przybornika: *Pobierz otwarte dane*</b>
 
@@ -85,6 +85,5 @@ Przybornik zawiera zestaw 39 narzędzi podzielonych na 9 ponumerowanych kategori
 - **Preferowany kontakt:** [Profil LinkedIn (Mateusz Lubański)](https://www.linkedin.com/in/mateusz-luba%C5%84ski/)
 - **Repozytorium GitHub:** [https://github.com/Zyr4f4/Pobierz-otwarte-dane](https://github.com/Zyr4f4/Pobierz-otwarte-dane)
 - **Licencja wtyczki:** [GNU General Public License v3.0 (GPL-3.0)](LICENSE)
-- **Dane źródłowe:** Państwowy Zasób Geodezyjny i Kartograficzny (GUGiK / PZGiK) – udostępniane na zasadach otwartych danych zgodnie z ustawą *Prawo geodezyjne i kartograficzne*.
 
 ###### Nota: Projekt jest hobbystyczny — autor nie jest pracownikiem ESRI/GUGiK. Używasz narzędzia na własną odpowiedzialność.
