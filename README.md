@@ -1,4 +1,4 @@
-## <b>Toolbox odpowiedzialny za pobieranie danych udostępnianych przez GUGiK w ArcGIS Pro</b>
+## <b>Toolbox do Arcgisa Pro pozwalający na pobieranie otwartych danych, udostępnianych przez instytucje publiczne</b>
 
 ### <b>Aktualizacja `v1.1.0` (2026-12-22)</b>
 
