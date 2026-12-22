@@ -5,8 +5,8 @@
 		<CreaTime>17000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261030</ModDate>
-		<ModTime>170000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -15,13 +15,13 @@
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty stacji pomiarowych jakości powietrza z oficjalnego API Głównego Inspektoratu Ochrony Środowiska (GIOŚ) – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie stacji dla całego kraju, ze słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem bieżących indeksów jakości (ogólny oraz dla PM10, PM2.5, NO2, SO2, O3) oraz rzeczywistych stężeń substancji zanieczyszczających w [µg/m³].&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie punktowych danych o stacjach jakości powietrza z rejestru GIOŚ (moduł IoT) wraz z bieżącym indeksem i stężeniami zanieczyszczeń w czasie rzeczywistym do geobazy projektu.</idPurp>
 		<idCredit>Główny Inspektorat Ochrony Środowiska (GIOŚ) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
-		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (portal Jakość Powietrza / api.gios.gov.pl, zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane jako otwarte dane (ponowne wykorzystywanie informacji sektora publicznego) z obowiązkiem wskazania źródła: GIOŚ – portal Jakość Powietrza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>jakość powietrza</keyword><keyword>GIOŚ</keyword><keyword>smog</keyword><keyword>PM10</keyword><keyword>PM2.5</keyword><keyword>NO2</keyword><keyword>SO2</keyword><keyword>O3</keyword><keyword>TERYT</keyword>
 		</searchKeys>
 		<resConst>
 			<Consts>
-				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru GIOŚ (portal Jakość Powietrza / api.gios.gov.pl, zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane jako otwarte dane (ponowne wykorzystywanie informacji sektora publicznego) z obowiązkiem wskazania źródła: GIOŚ – portal Jakość Powietrza.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 			</Consts>
 		</resConst>
 	</dataIdInfo>

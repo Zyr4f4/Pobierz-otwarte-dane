@@ -5,14 +5,14 @@
 		<CreaTime>12000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261206</ModDate>
-		<ModTime>120000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
 			<resTitle>Wizualizacja kartograficzna BDOT10k (skorowidze)</resTitle>
 		</idCitation>
-		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Tworzy w geobazie warstwę poligonową skorowidza arkuszy wizualizacji kartograficznej BDOT10k w układzie PL-1992 (EPSG:2180) dla wybranych skal (1:100 000, 1:50 000, 1:25 000, 1:10 000) z adresami URL plików PDF i GeoTIFF, nazwami arkuszy 1:100k oraz opcjonalnym pobieraniem dat aktualności BDOT10k z usługi WMS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Tworzy w geobazie warstwę poligonową skorowidza arkuszy wizualizacji kartograficznej BDOT10k z usług GUGiK / PZGiK w układzie PL-1992 (EPSG:2180) dla wybranych skal (1:100 000, 1:50 000, 1:25 000, 1:10 000) z adresami URL plików PDF i GeoTIFF, nazwami arkuszy 1:100k oraz opcjonalnym pobieraniem dat aktualności BDOT10k z usługi WMS.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Generowanie skorowidzów arkuszy wizualizacji kartograficznej BDOT10k w podziale sekcyjnym PL-1992 dla całego kraju, jednostki TERYT lub wskazanego obszaru.</idPurp>
 		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
 		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>

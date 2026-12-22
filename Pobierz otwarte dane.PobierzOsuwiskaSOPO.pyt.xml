@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata xml:lang="pl">
+	<Esri>
+		<CreaDate>20261221</CreaDate>
+		<CreaTime>14500000</CreaTime>
+		<ArcGISFormat>1.0</ArcGISFormat>
+		<SyncOnce>TRUE</SyncOnce>
+		<ModDate>20261221</ModDate>
+		<ModTime>174500</ModTime>
+	</Esri>
+	<dataIdInfo>
+		<idCitation>
+			<resTitle>Osuwiska i tereny zagrożone ruchami masowymi</resTitle>
+		</idCitation>
+		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera granice osuwisk, terenów zagrożonych ruchami masowymi oraz opcjonalnie szczegółowe elementy morfologii i strefy aktywności osuwisk w układzie EPSG:2180. Dane pochodzą z Systemu Osłony Przeciwosuwiskowej (SOPO) udostępnianego przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB): https://geologia.pgi.gov.pl/srv/rest/services/geozagrozenia/sopo_obszary/MapServer oraz https://osuwiska.pgi.gov.pl.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie danych dla wybranej jednostki TERYT (województwo, powiat lub gmina z granicą z ULDK), dla obszaru wskazanego na mapie (ołówek / warstwa poligonowa) albo dla całego kraju, z automatycznym adaptacyjnym podziałem na kafle.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
+		<idPurp>Pobieranie danych osuwiskowych (osuwiska, tereny zagrożone ruchami masowymi, strefy aktywności oraz elementy morfologii osuwisk) z systemu SOPO (PIG-PIB) bezpośrednio do geobazy projektu ArcGIS Pro.</idPurp>
+		<idCredit>Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB), System Osłony Przeciwosuwiskowej (SOPO) | Usługa: https://geologia.pgi.gov.pl/srv/rest/services/geozagrozenia/sopo_obszary/MapServer | Portal: https://osuwiska.pgi.gov.pl | Autor wtyczki: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z Systemu Osłony Przeciwosuwiskowej (SOPO) prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://osuwiska.pgi.gov.pl), stanowią informację geologiczną (ustawa Prawo geologiczne i górnicze) o charakterze poglądowym i podlegają warunkom udostępniania oraz cytowania autorów opracowań SOPO.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<searchKeys>
+			<keyword>geologia</keyword><keyword>SOPO</keyword><keyword>PIG-PIB</keyword><keyword>osuwiska</keyword><keyword>tereny zagrożone</keyword><keyword>ruchy masowe</keyword><keyword>geozagrożenia</keyword><keyword>skarpy</keyword><keyword>strefy aktywności</keyword><keyword>TERYT</keyword><keyword>GUGiK</keyword>
+		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z Systemu Osłony Przeciwosuwiskowej (SOPO) prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://osuwiska.pgi.gov.pl), stanowią informację geologiczną (ustawa Prawo geologiczne i górnicze) o charakterze poglądowym i podlegają warunkom udostępniania oraz cytowania autorów opracowań SOPO.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
+	</dataIdInfo>
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzOsuwiskaSOPO" displayname="Osuwiska i tereny zagrożone ruchami masowymi" toolboxalias="GUGiK_tools" xmlns="">
+		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
+		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera granice osuwisk, terenów zagrożonych ruchami masowymi oraz opcjonalnie szczegółowe elementy morfologii i strefy aktywności z systemu SOPO Państwowego Instytutu Geologicznego – PIB (PIG-PIB, https://geologia.pgi.gov.pl/srv/rest/services/geozagrozenia/sopo_obszary/MapServer) do geobazy w układzie EPSG:2180.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Źródło danych (system SOPO PIG-PIB):&lt;/B&gt; Dane pochodzą z usługi ArcGIS REST SOPO udostępnianej przez Państwowy Instytut Geologiczny – PIB: https://geologia.pgi.gov.pl/srv/rest/services/geozagrozenia/sopo_obszary/MapServer (portal: https://osuwiska.pgi.gov.pl).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Zasięg danych:&lt;/B&gt; Wybierz jednostkę administracyjną ze słownika TERYT (Województwo -&amp;gt; Powiat -&amp;gt; Gmina), wskaż obszar na mapie (ołówek / warstwa poligonowa) lub pobierz dane dla całego kraju.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Warstwy do pobrania:&lt;/B&gt; Domyślnie zaznaczone są główne warstwy &lt;I&gt;Osuwiska&lt;/I&gt; oraz &lt;I&gt;Tereny zagrożone ruchami masowymi&lt;/I&gt;; dodatkowo możesz wybrać &lt;I&gt;Strefy aktywności osuwisk&lt;/I&gt;, &lt;I&gt;Granice osuwisk&lt;/I&gt;, skarpy, rowy, progi, czoła, szczeliny, rumosze, zagłębienia, zbiorniki i podmokłości oraz źródła i wysięki.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Geobaza docelowa:&lt;/B&gt; Wskaż geobazę plikową (.gdb) lub pozostaw domyślną geobazę projektu. Wynikowe klasy obiektów (m.in. &lt;I&gt;SOPO_osuwiska&lt;/I&gt;, &lt;I&gt;SOPO_tereny_zagrozone&lt;/I&gt;) zostaną automatycznie dodane do aktywnej mapy z czytelnymi opisami domen kodowanych.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Uwaga dotycząca użycia danych:&lt;/B&gt; Usługa SOPO udostępnia dane w skali szczegółowości 1:10 000 poprzez operację identify – narzędzie automatycznie dzieli obszar na mniejsze kafle w miejscach o dużej gęstości obiektów. Każdorazowe wykorzystanie danych wymaga cytowania autorów opracowań zgodnie z zasadami dostępnymi na osuwiska.pgi.gov.pl.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<parameters>
+			<param name="area_method" displayname="Zasięg danych / Metoda określenia obszaru" type="Required" direction="Input" datatype="GPString" expression="area_method">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Sposób wyznaczenia obszaru pobierania danych SOPO: kaskadowy wybór ze słownika TERYT, cały kraj lub poligon wskazany na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="input_features" displayname="Wskaż obszar (ołówek) lub wybierz warstwę" type="Optional" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Obszar wyszukiwania narysowany na mapie lub wskazany jako warstwa poligonowa (aktywny dla metody wskazania obszaru).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="wojewodztwo" displayname="Województwo" type="Optional" direction="Input" datatype="GPString" expression="wojewodztwo">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Województwo ze słownika TERYT, dla którego granic pobrane zostaną dane z systemu SOPO.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="powiat" displayname="Powiat (opcjonalnie - puste oznacza całe województwo)" type="Optional" direction="Input" datatype="GPString" expression="powiat">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalny powiat w wybranym województwie. Pozostaw puste, aby pobrać dane dla całego województwa.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="gmina" displayname="Gmina (opcjonalnie - puste oznacza cały powiat)" type="Optional" direction="Input" datatype="GPString" expression="gmina">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Opcjonalna gmina w wybranym powiecie. Pozostaw puste, aby pobrać dane dla całego powiatu.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="warstwy" displayname="Warstwy do pobrania" type="Required" direction="Input" datatype="GPString" expression="warstwy">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór warstw z systemu SOPO PIG-PIB (14 warstw). Domyślnie zaznaczone są Osuwiska oraz Tereny zagrożone ruchami masowymi.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_ws" displayname="Geobaza docelowa (domyślnie: geobaza projektu)" type="Optional" direction="Input" datatype="DEWorkspace" expression="out_ws">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Docelowa geobaza plikowa (.gdb), w której zapisane zostaną wybrane klasy obiektów SOPO (np. SOPO_osuwiska, SOPO_tereny_zagrozone).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="overwrite" displayname="Nadpisz istniejące warstwy w geobazie" type="Optional" direction="Input" datatype="GPBoolean" expression="overwrite">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Określa, czy wyczyścić i nadpisać istniejące klasy obiektów w geobazie docelowej przed zapisem nowych rekordów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+			<param name="out_layer" displayname="Wynikowa warstwa (Ukryta)" type="Derived" direction="Output" datatype="GPFeatureLayer" expression="out_layer">
+				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Parametr wyjściowy wskazujący ostatnią zapisaną klasę obiektów (automatycznie dodawaną do aktywnej mapy).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
+			</param>
+		</parameters>
+	</tool>
+</metadata>

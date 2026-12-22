@@ -5,8 +5,8 @@
 		<CreaTime>18300000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261207</ModDate>
-		<ModTime>183000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -15,13 +15,13 @@
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera granice udokumentowanych złóż kopalin oraz wyselekcjonowanych złóż wybilansowanych (archiwalnych) w układzie EPSG:2180. Wszystkie narzędzia w kategorii „9. Geologia” korzystają bezpośrednio z zasobów systemu MIDAS (System Gospodarki i Ochrony Bogactw Mineralnych Polski / Centralna Baza Danych Geologicznych) udostępnianego przez Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB): https://baza.pgi.gov.pl/geoportal/uslugi/gis.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie danych dla wybranej jednostki TERYT (województwo, powiat lub gmina z granicą z ULDK), dla obszaru wskazanego na mapie (ołówek / warstwa poligonowa) albo dla całego kraju, z opcjonalnym filtrowaniem po nazwie lub symbolu kopaliny.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie poligonowych granic udokumentowanych oraz wybilansowanych złóż kopalin z systemu MIDAS (PIG-PIB) bezpośrednio do geobazy projektu ArcGIS Pro.</idPurp>
 		<idCredit>Państwowy Instytut Geologiczny – Państwowy Instytut Badawczy (PIG-PIB), system MIDAS (Centralna Baza Danych Geologicznych) | Usługi GIS: https://baza.pgi.gov.pl/geoportal/uslugi/gis | Autor wtyczki: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
-		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) jako informacja sektora publicznego o charakterze poglądowym i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB (z obowiązkiem wskazania źródła: PIG-PIB, system MIDAS).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>geologia</keyword><keyword>MIDAS</keyword><keyword>PIG-PIB</keyword><keyword>CBDG</keyword><keyword>złoża</keyword><keyword>kopaliny</keyword><keyword>złoża wybilansowane</keyword><keyword>surowce mineralne</keyword><keyword>TERYT</keyword><keyword>GUGiK</keyword>
 		</searchKeys>
 		<resConst>
 			<Consts>
-				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub (https://github.com/Zyr4f4/Pobierz-otwarte-dane). Pobierane dane przestrzenne pochodzą z systemu MIDAS prowadzonego przez Państwowy Instytut Geologiczny – PIB (https://baza.pgi.gov.pl/geoportal/uslugi/gis) jako informacja sektora publicznego o charakterze poglądowym i podlegają warunkom udostępniania usług sieciowych GIS PIG-PIB (z obowiązkiem wskazania źródła: PIG-PIB, system MIDAS).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 			</Consts>
 		</resConst>
 	</dataIdInfo>

@@ -5,8 +5,8 @@
 		<CreaTime>12000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261201</ModDate>
-		<ModTime>195500</ModTime>
+		<ModDate>20261218</ModDate>
+		<ModTime>153000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -14,6 +14,8 @@
 		</idCitation>
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wczytuje, parsuje, konwertuje do geobazy i stylizuje lokalny plik Planu Ogólnego Gminy w formacie GML, XML lub ZIP (np. pobrany z BIP gminy lub Rejestru Urbanistycznego).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Lokalny import, konwersja i stylizacja plików GML/XML/ZIP Planów Ogólnych Gmin w ArcGIS Pro.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / Rejestr Urbanistyczny / WDU / BIP gmin | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane zbiory danych planowania przestrzennego (POG, MPZP, SUiKZP) pochodzą z oficjalnych rejestrów publicznych (GUGiK, Rejestr Urbanistyczny, WDU, BIP gmin) i są udostępniane jako otwarte dane publiczne.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword>
 			<keyword>POG</keyword>
@@ -22,10 +24,23 @@
 			<keyword>ZIP</keyword>
 			<keyword>BIP</keyword>
 		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane zbiory danych planowania przestrzennego (POG, MPZP, SUiKZP) pochodzą z oficjalnych rejestrów publicznych (GUGiK, Rejestr Urbanistyczny, WDU, BIP gmin) i są udostępniane jako otwarte dane publiczne.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
 	</dataIdInfo>
-	<tool name="WczytajPOGPlik" displayname="Wczytaj plan ogólny z pliku (GML / ZIP)" toolboxalias="GUGiK_tools">
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="WczytajPOGPlik" displayname="Wczytaj plan ogólny z pliku (GML / ZIP)" toolboxalias="GUGiK_tools" xmlns="">
 		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
 		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Konwertuje lokalny plik GML/XML/ZIP planu ogólnego gminy do klas obiektów geobazy wraz z podglądem HTML Leaflet.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż plik źródłowy:&lt;/B&gt; Wybierz lokalny plik .gml, .xml lub archiwum .zip zawierające plan ogólny gminy.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż miejsce zapisu:&lt;/B&gt; Podaj folder wyjściowy (na rozpakowane pliki i raport HTML) oraz opcjonalnie docelową geobazę (.gdb).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Opcje prezentacji:&lt;/B&gt; Włącz automatyczne dodanie ostylowanych warstw do aktywnej mapy oraz wygenerowanie interaktywnego raportu HTML Leaflet.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
 		<parameters>
 			<param name="in_file" displayname="Plik planu ogólnego (.gml, .xml, .zip)" type="Required" direction="Input" datatype="DEFile" expression="in_file">
 				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Ścieżka do lokalnego pliku GML, XML lub archiwum ZIP zawierającego plan ogólny gminy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>

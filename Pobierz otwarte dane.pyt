@@ -400,6 +400,14 @@ class PobierzObszaryITerenyGornicze(_LazyTool):
     category = "9. Geologia"
 
 
+class PobierzOsuwiskaSOPO(_LazyTool):
+    _module_path = "src.geologia.sopo"
+    _class_name = "PobierzOsuwiskaSOPOImpl"
+    label = "Osuwiska i tereny zagrożone ruchami masowymi"
+    description = "Pobiera granice osuwisk, terenów zagrożonych ruchami masowymi oraz opcjonalnie szczegółowe elementy morfologii i strefy aktywności z systemu SOPO Państwowego Instytutu Geologicznego – PIB (PIG-PIB) do geobazy."
+    category = "9. Geologia"
+
+
 class Toolbox(object):
     def __init__(self):
         self.label = "Pobierz otwarte dane"
@@ -456,4 +464,5 @@ class Toolbox(object):
             # 9. Geologia
             PobierzZlozaKopalin,
             PobierzObszaryITerenyGornicze,
+            PobierzOsuwiskaSOPO,
         ]

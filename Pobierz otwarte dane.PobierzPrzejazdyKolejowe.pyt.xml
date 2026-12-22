@@ -5,8 +5,8 @@
 		<CreaTime>19300000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261024</ModDate>
-		<ModTime>193000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -14,14 +14,14 @@
 		</idCitation>
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera dane o przejazdach kolejowo-drogowych ze zbiorczej usługi WFS GUGiK dla obszaru wskazanego warstwą poligonową lub narysowanego na mapie.&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Usługa integruje dane 13 operatorów sieci kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście, Cargotor, JSK, PMT, Infra SILESIA, KPK-LK, MB Infrastruktura, Euroterminal Sławków, PGNiG Termika). Narzędzie pozwala na pobranie wszystkich operatorów lub filtrowanie do wskazanych podmiotów, a także zapis do jednej wspólnej warstwy lub osobnych klas obiektów.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie punktowych danych o przejazdach kolejowo-drogowych z oficjalnej usługi WFS GUGiK dla 13 zarządców sieci kolejowej w Polsce.</idPurp>
-		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / PZGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
-		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<idCredit>13 zarządców sieci kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście) za pośrednictwem usługi WFS SDI GUGiK | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane o przejazdach kolejowo-drogowych pochodzą od 13 zarządców infrastruktury kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście) i są udostępniane przez zbiorczą usługę WFS SDI GUGiK na zasadach otwartych danych publicznych (ponowne wykorzystywanie informacji sektora publicznego).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword><keyword>kolej</keyword><keyword>przejazdy kolejowe</keyword><keyword>PKP PLK</keyword><keyword>PKP LHS</keyword><keyword>WKD</keyword><keyword>DSDiK</keyword><keyword>linie kolejowe</keyword><keyword>bezpieczeństwo</keyword><keyword>WFS</keyword>
 		</searchKeys>
 		<resConst>
 			<Consts>
-				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane przestrzenne pochodzą z Państwowego Zasobu Geodezyjnego i Kartograficznego (PZGiK) i są udostępniane na zasadach otwartych danych (ustawa Prawo geodezyjne i kartograficzne).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane o przejazdach kolejowo-drogowych pochodzą od 13 zarządców infrastruktury kolejowej (m.in. PKP PLK, PKP LHS, DSDiK Wrocław, WKD, SKM w Trójmieście) i są udostępniane przez zbiorczą usługę WFS SDI GUGiK na zasadach otwartych danych publicznych (ponowne wykorzystywanie informacji sektora publicznego).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 			</Consts>
 		</resConst>
 	</dataIdInfo>

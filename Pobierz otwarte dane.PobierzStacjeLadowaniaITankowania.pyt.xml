@@ -5,8 +5,8 @@
 		<CreaTime>15500000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261030</ModDate>
-		<ModTime>155000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -15,13 +15,13 @@
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty ogólnodostępnych stacji ładowania pojazdów elektrycznych (EV) oraz stacji tankowania paliw alternatywnych: wodoru (H2), sprężonego gazu ziemnego (CNG) i skroplonego gazu ziemnego (LNG) z oficjalnej Ewidencji Infrastruktury Paliw Alternatywnych (EIPA UDT) - tożsamej ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie umożliwia pobranie danych dla całego kraju, według słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem szczegółowych atrybutów technicznych, handlowych (operator, dane kontaktowe, adres, typy złączy, moce [kW], cennik, godziny otwarcia, metody płatności) oraz bieżącym statusem dostępności punktów w czasie rzeczywistym.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie punktowych danych o stacjach ładowania pojazdów elektrycznych i paliw alternatywnych z rejestru EIPA UDT (moduł IoT) wraz ze statusem dostępności w czasie rzeczywistym do geobazy projektu.</idPurp>
 		<idCredit>Urząd Dozoru Technicznego (UDT EIPA) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
-		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (eipa.udt.gov.pl, prowadzonego na podstawie ustawy o elektromobilności i paliwach alternatywnych; dane wprowadzają operatorzy infrastruktury) i są udostępniane na zasadach ponownego wykorzystywania informacji sektora publicznego.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>stacje ładowania</keyword><keyword>elektromobilność</keyword><keyword>EV</keyword><keyword>UDT</keyword><keyword>EIPA</keyword><keyword>wodór</keyword><keyword>CNG</keyword><keyword>LNG</keyword><keyword>paliwa alternatywne</keyword><keyword>ładowarki</keyword><keyword>TERYT</keyword>
 		</searchKeys>
 		<resConst>
 			<Consts>
-				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru EIPA UDT (eipa.udt.gov.pl, prowadzonego na podstawie ustawy o elektromobilności i paliwach alternatywnych; dane wprowadzają operatorzy infrastruktury) i są udostępniane na zasadach ponownego wykorzystywania informacji sektora publicznego.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 			</Consts>
 		</resConst>
 	</dataIdInfo>

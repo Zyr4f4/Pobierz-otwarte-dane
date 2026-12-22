@@ -5,8 +5,8 @@
 		<CreaTime>17000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261030</ModDate>
-		<ModTime>174000</ModTime>
+		<ModDate>20261221</ModDate>
+		<ModTime>160000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -15,13 +15,13 @@
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera obiekty stacji hydrologicznych (posterunków wodowskazowych) z oficjalnego API Instytutu Meteorologii i Gospodarki Wodnej (IMGW-PIB) – tożsamego ze źródłem danych modułu IoT Geoportalu (GUGiK).&lt;/SPAN&gt;&lt;/P&gt;&lt;P&gt;&lt;SPAN&gt;Umożliwia pobranie stacji dla całego kraju, ze słownika TERYT (kaskadowy wybór: województwo -&gt; powiat z automatycznym docięciem do granicy administracyjnej PRG) lub dla wskazanego na mapie obszaru (ołówek / warstwa poligonowa), wraz z kompletem bieżących pomiarów stanów wód [cm], temperatur wody [°C], przepływów [m³/s], poziomów stanów ostrzegawczych i alarmowych oraz zjawisk lodowych i zarastania.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie punktowych danych o stacjach hydrologicznych IMGW-PIB (moduł IoT) wraz z bieżącymi stanami wód i statusem zagrożenia powodziowego do geobazy projektu.</idPurp>
 		<idCredit>Instytut Meteorologii i Gospodarki Wodnej - PIB (IMGW-PIB) / Główny Urząd Geodezji i Kartografii (GUGiK) | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
-		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (danepubliczne.imgw.pl, zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na podstawie ustawy o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (wybrane zbiory na licencji CC BY 4.0) z obowiązkiem wskazania źródła (IMGW-PIB).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword><keyword>IoT</keyword><keyword>hydrologia</keyword><keyword>IMGW</keyword><keyword>stan wody</keyword><keyword>rzeka</keyword><keyword>wodowskaz</keyword><keyword>zagrożenie powodziowe</keyword><keyword>stan alarmowy</keyword><keyword>stan ostrzegawczy</keyword><keyword>przepływ</keyword><keyword>TERYT</keyword>
 		</searchKeys>
 		<resConst>
 			<Consts>
-				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na zasadach otwartych danych publicznych.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane dane pochodzą z publicznego rejestru IMGW-PIB (danepubliczne.imgw.pl, zintegrowanego z modułem IoT Geoportal.gov.pl) i są udostępniane na podstawie ustawy o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego (wybrane zbiory na licencji CC BY 4.0) z obowiązkiem wskazania źródła (IMGW-PIB).&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 			</Consts>
 		</resConst>
 	</dataIdInfo>

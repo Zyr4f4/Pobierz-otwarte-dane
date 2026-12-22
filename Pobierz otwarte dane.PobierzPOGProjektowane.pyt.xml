@@ -5,8 +5,8 @@
 		<CreaTime>12000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261201</ModDate>
-		<ModTime>195500</ModTime>
+		<ModDate>20261218</ModDate>
+		<ModTime>153000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -14,6 +14,8 @@
 		</idCitation>
 		<idAbs>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera, parsuje i wizualizuje projektowane Plany Ogólne Gmin (POG w trakcie procedowania / konsultacji) z Rejestru Urbanistycznego, WDU i BIP.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</idAbs>
 		<idPurp>Pobieranie i konwersja projektowanych planów ogólnych gmin (GML/ZIP) do geobazy wraz z automatyczną symbolizacją i podglądem HTML.</idPurp>
+		<idCredit>Główny Urząd Geodezji i Kartografii (GUGiK) / Rejestr Urbanistyczny / WDU / BIP gmin | Autor: Mateusz Lubański (preferowany kontakt: https://www.linkedin.com/in/mateusz-luba%C5%84ski/) | Repozytorium GitHub: https://github.com/Zyr4f4/Pobierz-otwarte-dane | Licencja: GNU GPL v3.0</idCredit>
+		<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane zbiory danych planowania przestrzennego (POG, MPZP, SUiKZP) pochodzą z oficjalnych rejestrów publicznych (GUGiK, Rejestr Urbanistyczny, WDU, BIP gmin) i są udostępniane jako otwarte dane publiczne.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
 		<searchKeys>
 			<keyword>GUGiK</keyword>
 			<keyword>POG</keyword>
@@ -22,10 +24,23 @@
 			<keyword>planowanie przestrzenne</keyword>
 			<keyword>GML</keyword>
 		</searchKeys>
+		<resConst>
+			<Consts>
+				<useLimit>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wtyczka udostępniana jest na licencji wolnego oprogramowania GNU General Public License v3.0 (GPL 3.0). Kod źródłowy jest otwarty i dostępny w repozytorium GitHub. Pobierane zbiory danych planowania przestrzennego (POG, MPZP, SUiKZP) pochodzą z oficjalnych rejestrów publicznych (GUGiK, Rejestr Urbanistyczny, WDU, BIP gmin) i są udostępniane jako otwarte dane publiczne.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</useLimit>
+			</Consts>
+		</resConst>
 	</dataIdInfo>
-	<tool name="PobierzPOGProjektowane" displayname="Plany ogólne gmin - projektowane (w opracowaniu)" toolboxalias="GUGiK_tools">
+	<distInfo>
+		<distributor>
+			<distorFormat>
+				<formatName>ArcToolbox Tool</formatName>
+			</distorFormat>
+		</distributor>
+	</distInfo>
+	<tool name="PobierzPOGProjektowane" displayname="Plany ogólne gmin - projektowane (w opracowaniu)" toolboxalias="GUGiK_tools" xmlns="">
 		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
 		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Pobiera projektowane plany ogólne gmin ze źródeł urzędowych oraz zapisuje warstwy wektorowe w geobazie i podgląd HTML Leaflet.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wybierz jednostkę TERYT:&lt;/B&gt; Wskaż województwo oraz opcjonalnie powiat lub konkretną gminę; narzędzie pobiera projektowane POG (w trakcie procedowania i konsultacji) z Rejestru Urbanistycznego, WDU oraz BIP.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wskaż miejsce zapisu:&lt;/B&gt; Podaj folder wyjściowy na pobrane pliki GML i raport HTML oraz opcjonalnie geobazę docelową (.gdb).&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Opcje prezentacji:&lt;/B&gt; Włącz automatyczne dodanie ostylowanych warstw do aktywnej mapy, generowanie podglądu HTML Leaflet oraz nadpisywanie istniejących danych.&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
 		<parameters>
 			<param name="wojewodztwo" displayname="Województwo" type="Required" direction="Input" datatype="GPString" expression="wojewodztwo">
 				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Wybór województwa ze słownika TERYT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>

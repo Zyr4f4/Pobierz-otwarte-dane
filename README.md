@@ -1,4 +1,14 @@
-## <b>Toolbox odpowiedzialny za otwartych danych w ArcGIS Pro</b>
+## <b>Toolbox odpowiedzialny za pobieranie danych udostępnianych przez GUGiK w ArcGIS Pro</b>
+
+### <b>Aktualizacja `v1.1.0` (2026-12-22)</b>
+
+- **9. Geologia (+1 nowe narzędzie — łącznie 40 narzędzi w 9 kategoriach):**
+  - *Osuwiska i tereny zagrożone ruchami masowymi (PIG-PIB SOPO)* — pobieranie granic osuwisk, terenów zagrożonych ruchami masowymi, stref aktywności i elementów morfologii (14 warstw z usługi `sopo_obszary/MapServer` z adaptacyjnym kafelkowaniem i tłumaczeniem kodów domenowych).
+- **Metadane i dokumentacja:**
+  - Uzupełniono opisy parametrów (`dialogReference`) oraz sekcję informacyjną i kontaktową w plikach `.pyt.xml` przybornika i narzędzi.
+  - Zaktualizowano dokumentację w [docs/09-geologia.md](docs/09-geologia.md) oraz [README.md](README.md).
+
+---
 
 ### <b>Aktualizacja `v1.0.0` (2026-12-07) — nowa nazwa przybornika: *Pobierz otwarte dane*</b>
 
@@ -30,7 +40,7 @@ Nowe narzędzia dodane względem poprzedniego wydania:
 
 ---
 
-Przybornik zawiera zestaw 39 narzędzi podzielonych na 9 ponumerowanych kategorii, pozwalających na bezpośrednie pobieranie i przetwarzanie danych udostępnianych przez PZGiK / GUGiK oraz wybrane instytucje zewnętrzne wprost do projektów ArcGIS Pro (układ `EPSG:2180`).
+Przybornik zawiera zestaw 40 narzędzi podzielonych na 9 ponumerowanych kategorii, pozwalających na bezpośrednie pobieranie i przetwarzanie danych udostępnianych przez PZGiK / GUGiK oraz wybrane instytucje zewnętrzne wprost do projektów ArcGIS Pro (układ `EPSG:2180`).
 
 ### <b>Kategorie narzędzi (szczegółowe opisy w `docs/`)</b>
 
@@ -44,7 +54,7 @@ Przybornik zawiera zestaw 39 narzędzi podzielonych na 9 ponumerowanych kategori
 | **6. Topografia** | Paczki BDOT10k (aktualne i archiwalne), BDOO, PRNG oraz wizualizacja BDOT10k | [06-topografia.md](docs/06-topografia.md) |
 | **7. Paczki danych** | RCN, strefy wyłączone turbin wiatrowych, przejazdy kolejowe, strefa buforowa KGSG | [07-paczki-danych.md](docs/07-paczki-danych.md) |
 | **8. Dane innych instytucji** | Stacje jakości powietrza GIOŚ, stacje ładowania EV / paliw EIPA UDT, hydrologia IMGW | [08-dane-innych-instytucji.md](docs/08-dane-innych-instytucji.md) |
-| **9. Geologia** | Złoża kopalin oraz obszary i tereny górnicze z systemu MIDAS (PIG-PIB) | [09-geologia.md](docs/09-geologia.md) |
+| **9. Geologia** | Złoża kopalin, obszary i tereny górnicze (MIDAS) oraz osuwiska i tereny zagrożone ruchami masowymi (SOPO PIG-PIB) | [09-geologia.md](docs/09-geologia.md) |
 
 ---
 
@@ -85,5 +95,6 @@ Przybornik zawiera zestaw 39 narzędzi podzielonych na 9 ponumerowanych kategori
 - **Preferowany kontakt:** [Profil LinkedIn (Mateusz Lubański)](https://www.linkedin.com/in/mateusz-luba%C5%84ski/)
 - **Repozytorium GitHub:** [https://github.com/Zyr4f4/Pobierz-otwarte-dane](https://github.com/Zyr4f4/Pobierz-otwarte-dane)
 - **Licencja wtyczki:** [GNU General Public License v3.0 (GPL-3.0)](LICENSE)
+- **Dane źródłowe:** Państwowy Zasób Geodezyjny i Kartograficzny (GUGiK / PZGiK) – udostępniane na zasadach otwartych danych zgodnie z ustawą *Prawo geodezyjne i kartograficzne*.
 
 ###### Nota: Projekt jest hobbystyczny — autor nie jest pracownikiem ESRI/GUGiK. Używasz narzędzia na własną odpowiedzialność.

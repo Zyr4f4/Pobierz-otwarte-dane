@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 import ssl
 import zlib
 
-CURRENT_VERSION = "1.0.0"
+CURRENT_VERSION = "1.1.0"
 REPO_URL = "https://github.com/Zyr4f4/Pobierz-otwarte-dane"
 LINKEDIN_URL = "https://www.linkedin.com/in/mateusz-luba%C5%84ski/"
 

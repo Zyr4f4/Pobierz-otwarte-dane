@@ -5,8 +5,8 @@
 		<CreaTime>18000000</CreaTime>
 		<ArcGISFormat>1.0</ArcGISFormat>
 		<SyncOnce>TRUE</SyncOnce>
-		<ModDate>20261202</ModDate>
-		<ModTime>180000</ModTime>
+		<ModDate>20261218</ModDate>
+		<ModTime>153000</ModTime>
 	</Esri>
 	<dataIdInfo>
 		<idCitation>
@@ -35,7 +35,7 @@
 	<tool name="PobierzSkorowidzNMTNMPT" displayname="Skorowidz NMT / NMPT" toolboxalias="GUGiK_tools" xmlns="">
 		<arcToolboxHelpPath>c:\program files\arcgis\pro\Resources\Help\gp</arcToolboxHelpPath>
 		<summary>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Narzędzie pobiera wektorowe poligony arkuszy ze skorowidzów NMT oraz NMPT z usługi WFS GUGiK do geobazy.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</summary>
-		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj obszar na mapie lub wybierz warstwę.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz produkt i układ:&lt;/B&gt; NMT lub NMPT w układzie PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz tryb roczników i filtry:&lt;/B&gt; Najbardziej aktualne pokrycie, wybrane lata lub wszystkie dostępne lata oraz opcjonalnie format i rozdzielczość.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Prezentacja na mapie:&lt;/B&gt; Grupa osobnych podwarstw dla każdego roku z kolorowymi obrysami i etykietą (rok, format, godło arkusza).&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
+		<usage>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Instrukcja obsługi krok po kroku:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;&lt;B&gt;Wskaż obszar:&lt;/B&gt; Narysuj obszar na mapie lub wybierz warstwę.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz produkt i układ:&lt;/B&gt; NMT lub NMPT w układzie PL-EVRF2007-NH lub PL-KRON86-NH.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Wybierz tryb roczników i filtry:&lt;/B&gt; Najbardziej aktualne pokrycie, wybrane lata lub wszystkie dostępne lata oraz opcjonalnie format i rozdzielczość.&lt;/LI&gt;&lt;LI&gt;&lt;B&gt;Prezentacja na mapie:&lt;/B&gt; Grupa osobnych podwarstw dla każdego roku z kolorowymi obrysami i etykietą (rok, format, godło arkusza).&lt;/LI&gt;&lt;/UL&gt;&lt;P&gt;&lt;SPAN&gt;&lt;B&gt;Informacje o projekcie i kontakt:&lt;/B&gt;&lt;/SPAN&gt;&lt;/P&gt;&lt;UL&gt;&lt;LI&gt;Autor projektu: &lt;B&gt;Mateusz Lubański&lt;/B&gt;&lt;/LI&gt;&lt;LI&gt;Preferowany kanał kontaktu: &lt;A HREF='https://www.linkedin.com/in/mateusz-luba%C5%84ski/'&gt;https://www.linkedin.com/in/mateusz-luba%C5%84ski/&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Repozytorium GitHub i zgłaszanie uwag: &lt;A HREF='https://github.com/Zyr4f4/Pobierz-otwarte-dane'&gt;https://github.com/Zyr4f4/Pobierz-otwarte-dane&lt;/A&gt;&lt;/LI&gt;&lt;LI&gt;Licencja oprogramowania: &lt;B&gt;GNU General Public License v3.0 (GPL 3.0)&lt;/B&gt;&lt;/LI&gt;&lt;/UL&gt;&lt;/DIV&gt;&lt;/DIV&gt;</usage>
 		<parameters>
 			<param name="input_features" displayname="Wskaż obszar na mapie (ołówek) lub wybierz warstwę" type="Required" direction="Input" datatype="GPFeatureRecordSetLayer" expression="input_features">
 				<dialogReference>&lt;DIV STYLE="text-align:Left;"&gt;&lt;DIV&gt;&lt;P&gt;&lt;SPAN&gt;Zasięg przestrzenny wyszukiwania arkuszy NMT/NMPT.&lt;/SPAN&gt;&lt;/P&gt;&lt;/DIV&gt;&lt;/DIV&gt;</dialogReference>
